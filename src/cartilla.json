@@ -1,0 +1,4640 @@
+[
+ {
+  "num": "01",
+  "seccion": "PORTADA",
+  "bloques": [
+   {
+    "t": "titulo",
+    "x": "Jugar, explorar y crecer"
+   },
+   {
+    "t": "p",
+    "x": "Cartilla pedagógica sobre didáctica, desarrollo y juego"
+   },
+   {
+    "t": "h2",
+    "x": "Cuatro etapas · Cuatro dimensiones · 48 experiencias"
+   },
+   {
+    "t": "p",
+    "x": "Una propuesta para planear, acompañar y observar aprendizajes con inclusión y respeto por los ritmos individuales."
+   },
+   {
+    "t": "dato",
+    "k": "Integrantes",
+    "x": [
+     "Yenny Cecilia Ramos Trochez",
+     "Ghensy Tatiana Hernandez Gonzalez"
+    ]
+   },
+   {
+    "t": "dato",
+    "k": "Asignatura",
+    "x": "DIDÁCTICA, CUERPO, MOVIMIENTO Y JUEGO"
+   },
+   {
+    "t": "dato",
+    "k": "Docente",
+    "x": "SANDRA MILENA BLANCO HERNÁNDEZ"
+   },
+   {
+    "t": "dato",
+    "k": "Institución",
+    "x": "UNIVERSIDAD INCCA DE COLOMBIA"
+   },
+   {
+    "t": "img",
+    "src": "img/image1.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "cuatro dimensiones que se articulan en la experiencia."
+   }
+  ]
+ },
+ {
+  "num": "02",
+  "seccion": "NAVEGACIÓN",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Contenido"
+   },
+   {
+    "t": "p",
+    "x": "Presentación y propósito · 3"
+   },
+   {
+    "t": "p",
+    "x": "Cómo usar la cartilla · 4"
+   },
+   {
+    "t": "p",
+    "x": "Conceptos fundamentales · 5-16"
+   },
+   {
+    "t": "p",
+    "x": "Capítulo 1. Sensoriomotora · 17; actividades 1-12 · 18-29"
+   },
+   {
+    "t": "p",
+    "x": "Capítulo 2. Preoperacional · 30; actividades 13-24 · 31-42"
+   },
+   {
+    "t": "p",
+    "x": "Capítulo 3. Operaciones concretas · 43; actividades 25-36 · 44-55"
+   },
+   {
+    "t": "p",
+    "x": "Capítulo 4. Operaciones formales · 56; actividades 37-48 · 57-68"
+   },
+   {
+    "t": "p",
+    "x": "Retos para el lector · 69"
+   },
+   {
+    "t": "p",
+    "x": "Recomendaciones para el docente · 70"
+   },
+   {
+    "t": "p",
+    "x": "Registro de observación · 71"
+   },
+   {
+    "t": "p",
+    "x": "Cierre reflexivo · 72"
+   },
+   {
+    "t": "p",
+    "x": "Bibliografía y fuentes · 73-74"
+   },
+   {
+    "t": "p",
+    "x": "Las fichas son las páginas de actividades de cada capítulo. No es necesario duplicarlas en otra sección."
+   }
+  ]
+ },
+ {
+  "num": "03",
+  "seccion": "INICIO",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Presentación y propósito"
+   },
+   {
+    "t": "p",
+    "x": "Esta cartilla reúne conceptos y propuestas pedagógicas para transformar la comprensión del desarrollo en decisiones de aula. El juego, la expresión, el movimiento y la exploración se reconocen como experiencias con valor propio, no solo como medios para cumplir una tarea (MEN, s. f.)."
+   },
+   {
+    "t": "p",
+    "x": "Su propósito es orientar experiencias que permitan comunicarse, actuar, relacionarse y pensar de maneras diversas. Cada ficha propone una dimensión principal, pero reconoce que el desarrollo es integrado."
+   },
+   {
+    "t": "p",
+    "x": "La organización por las cuatro etapas de Piaget responde a la guía de la asignatura. Los dos últimos capítulos se dirigen a escolares y adolescentes; integrando asi las cuatro etapas."
+   },
+   {
+    "t": "p",
+    "x": "Las actividades son propuestas originales para esta cartilla, apoyadas en las fuentes del final. Algunas retoman ideas generales de los ejemplos de la guía: exploración sensorial, teatro, clasificación y mejora del entorno.  "
+   }
+  ]
+ },
+ {
+  "num": "04",
+  "seccion": "INICIO",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Cómo usar la cartilla"
+   },
+   {
+    "t": "li",
+    "x": "Elige según intereses, experiencias y posibilidades de participación, no solo por edad."
+   },
+   {
+    "t": "li",
+    "x": "Lee objetivo, materiales, pasos, adaptaciones y evidencia antes de aplicar."
+   },
+   {
+    "t": "li",
+    "x": "Permite elegir, observar, descansar o participar mediante otros lenguajes."
+   },
+   {
+    "t": "li",
+    "x": "Observa acciones y apoyos: una ficha no diagnostica ni determina una etapa."
+   },
+   {
+    "t": "li",
+    "x": "En bebés, realiza encuentros breves, con adulto cercano, y detente ante malestar."
+   },
+   {
+    "t": "p",
+    "x": "Las edades son orientaciones de diseño, no requisitos ni hitos obligatorios. El desarrollo depende también de experiencias y contexto (OpenStax, s. f.; NAEYC, s. f.)."
+   },
+   {
+    "t": "campo",
+    "k": "Seguridad",
+    "x": "revisa edad indicada y estado de los juguetes. En menores de tres años evita piezas pequeñas, globos, canicas y elementos desprendibles. No uses imanes ni pilas accesibles. Supervisa de cerca: un material grande tampoco es seguro si se rompe. Estas propuestas no requieren comida, alturas ni objetos cortantes (CPSC, s. f.)."
+   },
+   {
+    "t": "p",
+    "x": "Ajusta los tiempos a la participación, sin competencias ni duraciones rígidas."
+   }
+  ]
+ },
+ {
+  "num": "05",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Didáctica"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Es la reflexión y la organización de las decisiones de enseñanza: para qué proponer una experiencia, qué ofrecer, cómo acompañar y cómo reconocer lo que ocurre."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Ayuda a que materiales, preguntas, tiempos y apoyos respondan a un propósito, en vez de acumular tareas sin sentido."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "El docente organiza un rincón de construcción, pregunta cómo sostener una torre y observa qué estrategias prueban los niños antes de cambiar la propuesta."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image2.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "NAEYC, s. f.; MEN, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "06",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Desarrollo infantil"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Es un proceso de cambios y continuidades en las formas de moverse, comunicarse, pensar y relacionarse. Ocurre en la interacción entre características personales, experiencias y contexto."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Permite acompañar trayectorias diversas sin suponer que todos aprenden lo mismo al mismo tiempo ni usar una sola actividad como prueba diagnóstica."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Dos niños participan en un cuento: uno narra y otro señala imágenes. Ambos comunican; el docente ofrece apoyos distintos y observa sus avances."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image3.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "UNICEF, s. f.; NAEYC, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "07",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Juego"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Es una experiencia de exploración, disfrute y creación de significados. En ella los niños toman decisiones, representan lo que viven y transforman situaciones con su imaginación."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Reconocer su valor evita reducirlo a premio o ejercicio encubierto. El docente cuida espacios, tiempo y materiales sin dirigir cada acción."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "En una tienda imaginaria, los niños asignan roles, acuerdan intercambios y cambian la historia a medida que juegan."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image4.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "MEN, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "08",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Expresión infantil"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Es la manera en que niños y niñas comunican ideas, sensaciones y experiencias mediante palabras, gestos, movimientos, sonidos, imágenes y juego dramático."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Escuchar distintos lenguajes permite reconocer voces que no se expresan mediante escritura o habla y evita imponer un único modelo de producción."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Después de un cuento, cada niño elige dibujar, dramatizar o contar una escena. El docente pregunta por su intención sin corregir el dibujo para hacerlo «bonito»."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image5.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "MEN, 2014; UNICEF, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "09",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Motricidad"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Es la capacidad de organizar acciones corporales para explorar, expresarse e interactuar. Incluye postura, equilibrio, coordinación y manipulación, en relación con percepción e intención."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Permite diseñar espacios accesibles y ofrecer movimiento con sentido, sin convertir diferencias corporales en falta de capacidad para aprender."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "En una construcción, unos niños transportan bloques, otros los colocan y otros señalan el diseño; los apoyos permiten participar a todos."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image6.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "UNICEF, s. f.; OMS, 2019."
+   }
+  ]
+ },
+ {
+  "num": "10",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Motricidad gruesa"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Comprende acciones que implican amplios grupos musculares y ajustes del cuerpo, como sostener una postura, desplazarse, girar o mantener equilibrio."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Orienta propuestas seguras y graduales según posibilidades reales, no según una exigencia de rapidez o una comparación entre compañeros."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Un camino marcado invita a avanzar, detenerse y cambiar de dirección. Puede recorrerse caminando, con movilidad asistida o mediante una ruta equivalente."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image7.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "UNICEF, s. f.; OMS, 2019."
+   }
+  ]
+ },
+ {
+  "num": "11",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Motricidad fina"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Se refiere a la coordinación de movimientos pequeños y precisos, especialmente de manos y dedos, en acciones como colocar, unir, dibujar o manipular."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Ayuda a elegir herramientas, tamaño de piezas y apoyos adecuados. No se limita a preparar la escritura ni debe desplazar el valor expresivo del arte."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Al crear un mural, un niño usa un crayón grueso y otro un agarre adaptado. Ambos deciden qué representar y cómo hacerlo."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image8.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "MEN, s. f.; UNICEF, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "12",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Dimensiones del desarrollo infantil"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Son perspectivas para comprender aspectos relacionados de la experiencia infantil. En esta cartilla se organizan, como pide la guía, en comunicativa, motora, socioafectiva y cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Permiten planear y observar con intención sin fragmentar al niño: una actividad puede favorecer varias dimensiones aunque tenga una principal."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "En un teatro, los niños narran, se mueven, negocian roles y organizan una secuencia. No ocurren cuatro aprendizajes aislados, sino una experiencia integrada."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image1.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "Guía de la asignatura, s. f.; UNICEF, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "13",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Dimensión comunicativa"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Comprende la construcción y el intercambio de significados mediante lenguaje oral, gestual, visual, escrito emergente o sistemas de comunicación con apoyo."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Permite planear oportunidades de escuchar, expresar, preguntar y comprender sin equiparar comunicación únicamente con hablar."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Un niño invita a leer mediante dibujo; otro dicta la frase a un adulto y otro señala un pictograma. Todos construyen un mensaje para alguien."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image9.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "UNICEF, s. f.; MEN, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "14",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Dimensión motora"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Se relaciona con el conocimiento y uso del cuerpo para actuar, desplazarse, manipular y expresarse en un entorno."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Ayuda a reconocer barreras del espacio y adaptar acciones para que el movimiento sea una oportunidad de participación, no un filtro de exclusión."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "El docente cambia el ancho de una ruta y ofrece movimientos sentados para que cada participante pueda seguir una secuencia compartida."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image10.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "UNICEF, s. f.; NAEYC, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "15",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Dimensión socioafectiva"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Incluye la construcción de vínculos, el reconocimiento y la expresión de emociones, la identidad y las formas de convivir con otros."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Invita a acompañar con sensibilidad, enseñar a pedir ayuda y construir acuerdos, sin confundir obediencia o silencio con bienestar."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Ante una disputa por materiales, el docente reconoce necesidades, ofrece palabras o gestos para pedir turno y acompaña la búsqueda de un acuerdo."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image11.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "UNICEF, s. f.; NAEYC, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "16",
+  "seccion": "CONCEPTOS FUNDAMENTALES",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Dimensión cognitiva"
+   },
+   {
+    "t": "campo",
+    "k": "Definición",
+    "x": "Comprende procesos de exploración, atención, memoria, representación y razonamiento que permiten construir conocimientos y resolver situaciones."
+   },
+   {
+    "t": "campo",
+    "k": "Importancia pedagógica",
+    "x": "Ayuda a proponer problemas con distintos apoyos y escuchar estrategias, en lugar de valorar solo respuestas correctas o memorísticas."
+   },
+   {
+    "t": "campo",
+    "k": "Ejemplo en el aula",
+    "x": "Los niños organizan figuras y explican qué criterio usaron. El docente pregunta cómo podrían agruparlas de otra manera."
+   },
+   {
+    "t": "h2",
+    "x": "Recurso visual"
+   },
+   {
+    "t": "img",
+    "src": "img/image12.png"
+   },
+   {
+    "t": "campo",
+    "k": "Esquema original",
+    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "OpenStax, s. f.; UNICEF, s. f.."
+   }
+  ]
+ },
+ {
+  "num": "17",
+  "seccion": "ETAPAS DE PIAGET",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Capítulo 1. Sensoriomotora"
+   },
+   {
+    "t": "campo",
+    "k": "Edad de referencia",
+    "x": "0 a 2 años, aproximadamente"
+   },
+   {
+    "t": "p",
+    "x": "El conocimiento se construye mediante acciones sensoriales y motoras. Explorar objetos, intercambiar señales y descubrir relaciones entre acciones y efectos son experiencias centrales de este marco."
+   },
+   {
+    "t": "campo",
+    "k": "Papel del docente",
+    "x": "Acompañar y responder sin sobreestimular. No adelantar posturas ni imponer movimientos."
+   },
+   {
+    "t": "h2",
+    "x": "Doce experiencias para participar"
+   },
+   {
+    "t": "p",
+    "x": "3 comunicativas, 3 motoras, 3 socioafectivas y 3 cognitivas."
+   },
+   {
+    "t": "campo",
+    "k": "Base pedagógica",
+    "x": "Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "OpenStax, s. f.; NAEYC, s. f. Para primera infancia: UNICEF, s. f.; MEN, s. f. Las aplicaciones a las fichas son propuestas de esta cartilla."
+   }
+  ]
+ },
+ {
+  "num": "18",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "01. Conversamos con sonidos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "0 a 12 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Favorecer intercambios de gestos y vocalizaciones."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tapete y voz del adulto."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Ubícate frente al bebé en una postura segura y cómoda."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Responde con suavidad a una señal espontánea del bebé."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Haz una pausa para darle oportunidad de responder, y repite sin exigir imitación."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Cierra ante señales de cansancio o incomodidad."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Acepta miradas y movimientos; no exijas vocalizar ni contacto visual."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Señal que inicia el intercambio y respuesta al turno del adulto."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "19",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "02. Mi libro de rostros"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "6 a 24 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Relacionar imágenes familiares con formas de comunicación."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Libro resistente con fotos autorizadas de personas cercanas, sin piezas desprendibles."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Muestra una foto y nombra a la persona."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Espera a que el niño observe, toque o señale."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Comenta su respuesta y ofrece una segunda imagen."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Invita a elegir cuál volver a mirar."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa imágenes grandes y contrastadas; descríbelas y acepta gestos."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Imagen elegida y forma de comunicar el interés."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "20",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "03. La canción que espera"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "12 a 24 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Anticipar un gesto dentro de una canción compartida."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Canción original: «Hola, hola, aquí estás; con tus manos saludarás»."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Canta despacio y muestra el saludo."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Repite y detente antes del gesto."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Acepta mirada, movimiento o sonido como continuación."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Ofrece repetir o terminar según su respuesta."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Acuerda otra señal si no usa las manos; evita sonidos intensos."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Señales de anticipación y de deseo de continuar."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "21",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "04. Alcanzo mi juguete"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "4 a 10 meses, según control postural."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar el alcance voluntario de un objeto próximo."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tapete firme y juguete grande, ligero y apto para su edad."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Con el bebé despierto y acompañado, usa una postura segura que ya tolere."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Muestra el juguete dentro de su alcance."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Espera su intento y acerca el objeto si hace falta, sin forzar movimientos."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Permite manipularlo y termina cuando se canse."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ajusta postura y apoyos con familia o profesionales; no fuerces agarres."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Intentos de mirar, aproximar la mano y tocar; apoyo necesario."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "22",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "05. La pelota va y vuelve"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "12 a 24 meses, con postura sentada estable."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Coordinar empuje y recepción de una pelota."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Pelota blanda grande y zona despejada."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Siéntate cerca, frente al niño."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Rueda lentamente la pelota hacia él."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Invita a devolverla con la parte del cuerpo que pueda usar."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Ajusta la distancia según su interés, sin competir."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa pelota contrastada y postura estable; acepta ayuda para empujar."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Seguimiento, empuje y recepción a una distancia accesible."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "23",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "06. Construyo y derribo"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "12 a 24 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Practicar prensión y colocación en una construcción sencilla."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Bloques grandes blandos para menores de tres años."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Ofrece dos bloques para explorar."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Modela colocar uno encima de otro."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Invita a añadir uno o derribar la torre en una zona libre."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Reconstruyan a su manera y guarden juntos."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa base antideslizante y altura accesible; permite empujar en vez de apilar."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Cómo toma, suelta y ajusta bloques."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "24",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "07. Hola, te veo"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "0 a 12 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Favorecer encuentros cálidos y predecibles con un adulto conocido."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Rostro y voz de la persona cuidadora."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Acércate de frente y saluda suavemente."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Espera una señal de disponibilidad."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Responde con respeto a su expresión o movimiento."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Despídete con la misma frase y ofrece descanso."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "No exijas contacto físico o visual; ajusta distancia, luz y volumen."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Señales observables de comodidad y respuesta del adulto."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "25",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "08. Mi objeto me acompaña"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "12 a 24 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Acompañar una transición con seguridad emocional y elección."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Objeto familiar seguro y adecuado para la edad."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Anticipa que pasarán del juego al cuento."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Ofrece llevar un objeto familiar."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Acompaña describiendo lo que va a ocurrir."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Permite conservarlo o dejarlo cuando quiera, sin forzar separación."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Acepta otra referencia familiar o una rutina verbal; consulta a la familia."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Apoyo que facilita la transición, sin medir rapidez de separación."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "26",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "09. Cuidamos al muñeco"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "18 a 24 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Participar en gestos iniciales de cuidado compartido."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Muñeco lavable sin piezas pequeñas."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Presenta al muñeco y di que necesita cuidado."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Modela acariciarlo o acomodarlo en el suelo."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Invita a elegir otro gesto y acompaña sin corregir su juego."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Despidan al muñeco y guárdenlo."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite cuidar mediante palabras, gestos o señalamientos; evita roles de género."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Iniciativas y acciones de cuidado sin atribuir emociones no observadas."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "27",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "10. Busco lo que se esconde"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "8 a 18 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar la presencia de un objeto que deja de verse."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Juguete grande y vaso ancho opaco sin bordes cortantes."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Deja observar y manipular el juguete."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Ocúltalo parcialmente bajo el vaso mientras mira."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Invita a buscarlo y destapa una parte si necesita ayuda."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Prueba ocultarlo por completo solo si mantiene interés."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa objeto contrastado; permite indicar a un adulto que levante el vaso."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Búsqueda, mirada o acción hacia el lugar de ocultación."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "28",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "11. Cesta de texturas seguras"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "6 a 18 meses, según postura."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar y comparar sensaciones con objetos seguros."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Cesta estable y tres juguetes grandes lavables de distintas texturas, aptos para su edad."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Revisa desgaste y piezas sueltas antes de presentar un objeto."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Permite explorar con el adulto al alcance de la mano."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ofrece otro y describe su acción: «lo aprietas», «es suave»."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Deja elegir y retira los materiales al terminar."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "No fuerces tocar texturas; permite observar y ofrece una alternativa conocida."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Elecciones y acciones de exploración, sin exigir clasificar."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "29",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "12. Entra y sale"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Sensoriomotora."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "12 a 24 meses."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar relaciones espaciales mediante acciones repetidas."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Recipiente ancho estable y bloques grandes seguros."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Modela introducir un bloque."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Invita a sacarlo y volverlo a meter a su ritmo."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Cambia la orientación del recipiente para explorar otra forma de recuperar objetos."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Nombra «dentro» y «fuera» mientras guardan."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Acerca el recipiente y permite indicar a otra persona dónde poner la pieza."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Acciones que repite y estrategias para recuperar objetos."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "30",
+  "seccion": "ETAPAS DE PIAGET",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Capítulo 2. Preoperacional"
+   },
+   {
+    "t": "campo",
+    "k": "Edad de referencia",
+    "x": "2 a 7 años, aproximadamente"
+   },
+   {
+    "t": "p",
+    "x": "El lenguaje y el juego simbólico permiten representar situaciones e imaginar posibilidades. Las explicaciones infantiles se apoyan en su experiencia y no deben medirse como razonamientos adultos."
+   },
+   {
+    "t": "campo",
+    "k": "Papel del docente",
+    "x": "Ofrecer materiales abiertos. Las fichas se concentran en 3-6 o 4-6 años por sus demandas; con 2 años se simplifican y acompañan individualmente."
+   },
+   {
+    "t": "h2",
+    "x": "Doce experiencias para participar"
+   },
+   {
+    "t": "p",
+    "x": "3 comunicativas, 3 motoras, 3 socioafectivas y 3 cognitivas."
+   },
+   {
+    "t": "campo",
+    "k": "Base pedagógica",
+    "x": "Representación simbólica y juego; múltiples lenguajes; participación con apoyos."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "OpenStax, s. f.; NAEYC, s. f. Para primera infancia: UNICEF, s. f.; MEN, s. f. Las aplicaciones a las fichas son propuestas de esta cartilla."
+   }
+  ]
+ },
+ {
+  "num": "31",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "13. El teatro de las voces"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Crear un relato con palabras, gestos y juego simbólico."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Títeres grandes sin piezas sueltas y escenario de cartón preparado."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Presenta dos personajes que quieren el mismo cuento."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Acuerden qué ocurre al inicio, después y al final."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Representen la historia con los lenguajes que elijan."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Inventen otro final sin evaluar la actuación."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa pictogramas, narración compartida o un rol sin exposición pública."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Ideas aportadas y conexión entre acciones del relato."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "32",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "14. El mensaje viajero"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "4 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Comunicar una intención mediante distintos lenguajes."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas grandes, colores gruesos y sobres."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Propón invitar a otro grupo a leer un cuento."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Cada niño dibuja, dicta al adulto o usa escritura emergente."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Entreguen el mensaje dentro del aula y consulten qué entendió el receptor."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Añadan detalles para hacerlo más claro."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Acepta pictogramas y comunicación aumentativa; no exijas escritura convencional."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Relación entre intención y comprensión del mensaje."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "33",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "15. La bolsa de las historias"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Ampliar una narración a partir de objetos conocidos."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Bolsa supervisada y tres objetos grandes de juego simbólico."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Saca un objeto e inicia una historia."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Invita a elegir otro y añadir una acción."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Reconstruyan usando «primero», «después» y «al final»."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Dibujen una escena y cuéntenla a quien quiera escuchar."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Mantén objetos visibles si la sorpresa incomoda; permite señalar una secuencia."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Vocabulario, gestos y conexiones narrativas, sin comparar niños."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "34",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "16. Camino de animales"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar desplazamientos y cambios de postura con imaginación."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Marcas de suelo bien adheridas e imágenes de animales."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Traza una ruta corta sin alturas y acuerda señal de parada."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Propón moverse como un animal sin exigir una forma única."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Invita a cambiar dirección o velocidad manteniendo control."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Termina con movimientos suaves y conversación."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece ruta ancha para movilidad asistida y representación con manos o silla."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Ajuste al espacio y control del movimiento, no rapidez."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "35",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "17. El mural de caminos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Coordinar movimientos de manos con intención expresiva."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Papel grande y crayones gruesos no tóxicos."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Fija el papel en una superficie accesible."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Invita a crear caminos para personajes imaginarios."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Recórranlos con un dedo y añadan lugares a elección."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Expongan el mural y expliquen un recorrido."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa agarres adaptados y distintas orientaciones del papel; admite trazos amplios."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Uso funcional del material y decisiones del trazo."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "36",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "18. La ciudad de bloques"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Coordinar ambas manos en una construcción colaborativa."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Bloques grandes, cartón sin grapas y base estable."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Elijan lugares para una ciudad de juego."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "En parejas, prueben maneras de apilar o unir piezas."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Conecten lugares con caminos y ajusten construcciones."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Recorran la ciudad con figuras grandes y guarden."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa piezas ligeras y antideslizantes; permite diseñar y dirigir sin manipular."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Ajustes de fuerza y coordinación durante la construcción."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "37",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "19. El clima de mis emociones"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Expresar estados emocionales y formas de pedir apoyo."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas de sol, nube y lluvia; papel."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Explica que las tarjetas son formas de contar, no etiquetas."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Invita a elegir una o pasar sin explicar motivos."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ante un caso ficticio, propongan compañía, pausa o ayuda."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Dibujen qué les ayuda y compartan solo si quieren."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Incluye tarjeta en blanco, gestos y espacio tranquilo; no pidas experiencias privadas."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Formas de comunicar necesidades y apoyos elegidos."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "38",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "20. La tienda de los turnos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "4 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Practicar acuerdos en un juego de roles."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Envases limpios sin bordes ni piezas pequeñas y cestas."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Organicen una tienda con roles rotativos."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Acuerden cómo pedir un objeto ocupado."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Jueguen y, ante un desacuerdo, propongan dos opciones."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Cambien roles y comenten qué acuerdo ayudó."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece turnos visuales y tiempos flexibles; evita relegar a alguien a observar."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Peticiones de turno, negociación y uso de ayuda."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "39",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "21. El jardín que hacemos juntos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Reconocer aportes diversos en una creación compartida."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Flores grandes de papel precortadas y mural."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Presenta un jardín donde caben flores diferentes."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Cada niño decora o dicta cómo quiere su flor."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Decidan dónde ubicarlas sin excluir ninguna."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Comenten una contribución de otra persona y cómo la respetaron."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite aportar colores, ideas o decisiones sin recortar; pregunta antes de ayudar."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Cooperación y reconocimiento de aportes, no calidad estética."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "40",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "22. La caja de las transformaciones"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Usar un mismo objeto para representar significados distintos."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Cajas grandes ligeras sin grapas."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Pregunta en qué podría convertirse una caja."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Elijan una idea y construyan una escena."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Transformen la misma caja en otro objeto con pocos cambios."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Conversen sobre qué imaginaron y qué sigue igual."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece imágenes como opciones y acepta usos inesperados o respuestas gestuales."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Sustituciones simbólicas e ideas que aparecen."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "41",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "23. Ordenamos el mundo cercano"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "3 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar semejanzas y diferencias mediante agrupaciones."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Figuras grandes de colores y bandejas."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Deja explorar las figuras."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Invita a reunir las que se parezcan para cada participante."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Pregunta o permite mostrar qué tienen en común."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Propón otra agrupación sin presentar la anterior como error."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa pocos objetos y atributos táctiles o visuales; permite señalar ubicaciones."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Criterio elegido y cambios con apoyo."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "42",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "24. ¿Qué pasó primero?"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Preoperacional."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "4 a 6 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Organizar secuencias cotidianas y anticipar un paso."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tres o cuatro imágenes de plantar y cuidar una planta."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Presenta las imágenes mezcladas y descríbanlas."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Invita a ordenarlas como crean que suceden."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Dramaticen y pregunten qué podría pasar después."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Contrasten con una experiencia o relato sin penalizar otras historias coherentes."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa objetos, relieve o narración; empieza con dos pasos."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Relaciones temporales y explicaciones, no solo orden final."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "43",
+  "seccion": "ETAPAS DE PIAGET",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Capítulo 3. Operaciones concretas"
+   },
+   {
+    "t": "campo",
+    "k": "Edad de referencia",
+    "x": "7 a 11 años, aproximadamente"
+   },
+   {
+    "t": "p",
+    "x": "El razonamiento lógico se apoya en situaciones y materiales concretos. Clasificación, seriación, conservación y reversibilidad permiten explicar y comprobar ideas."
+   },
+   {
+    "t": "campo",
+    "k": "Papel del docente",
+    "x": "Pedir razones, permitir manipulación y contrastar estrategias, sin etiquetar capacidades por un resultado."
+   },
+   {
+    "t": "h2",
+    "x": "Doce experiencias para participar"
+   },
+   {
+    "t": "p",
+    "x": "3 comunicativas, 3 motoras, 3 socioafectivas y 3 cognitivas."
+   },
+   {
+    "t": "campo",
+    "k": "Base pedagógica",
+    "x": "Razonamiento con materiales concretos; acuerdos y experiencias accesibles."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "OpenStax, s. f.; NAEYC, s. f. Para primera infancia: UNICEF, s. f.; MEN, s. f. Las aplicaciones a las fichas son propuestas de esta cartilla."
+   }
+  ]
+ },
+ {
+  "num": "44",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "25. La radio del aula"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Organizar información concreta para una audiencia."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Papel y micrófono simbólico de cartón."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Elijan un tema cercano, como el rincón de lectura."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Recojan dos datos observables sin nombres personales."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Preparen un guion con presentación, información y cierre."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Compartan en vivo en el aula y revisen si se entiende."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite texto, pictogramas y lectura compartida; no publiques grabaciones sin permiso."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Organización del mensaje y distinción entre dato y opinión."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "45",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "26. Explica tu construcción"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Dar instrucciones y comprobar su comprensión."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Bloques grandes y papel."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Una pareja construye un modelo sencillo."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Una persona explica cómo hacerlo y la otra intenta reproducirlo."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Comparen y localicen una instrucción que podría aclararse."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Cambien roles e incorporen dibujos o medidas."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "No uses vendas; permite ver el modelo y usar secuencias visuales."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Precisión de instrucciones y cambios tras preguntas."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "46",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "27. Entrevista de saberes"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Formular preguntas y resumir respuestas."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas y papel."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Elijan un tema no íntimo, como un juego favorito."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Preparen tres preguntas abiertas y acuerden poder no responder."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Alternen entrevista y escucha anotando ideas clave."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Resuman y consulten al otro si entendieron bien."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece preguntas modelo y respuestas escritas, gestuales o con apoyos."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Pertinencia de preguntas y fidelidad del resumen."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "47",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "28. La ruta con medidas"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Ajustar desplazamientos a referencias espaciales concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Cinta métrica y marcas de suelo."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Marquen una ruta corta y midan dos distancias."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Planeen cómo recorrerla sin carreras ni saltos obligatorios."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Realicen la ruta y ajusten las marcas según necesidad."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Comparen estrategias sin hacer un ranking."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece rutas para silla o andador y recorridos de manos en mesa."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Orientación y ajustes corporales, no rendimiento atlético."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "48",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "29. Diseñadores de mosaicos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Coordinar movimientos finos en un patrón propio."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Papel grande precortado, pegamento no tóxico y cartulina."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Observen dos patrones como punto de partida."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Planeen un diseño ubicando piezas sin pegar."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ajusten posiciones y peguen cuando estén conformes."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Expliquen decisiones y movimientos que ayudaron."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa piezas mayores y base antideslizante; permite dirigir a un compañero."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Coordinación de manos, precisión funcional y apoyos útiles."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "49",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "30. Ritmos en equipo"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Coordinar secuencias motoras a un ritmo compartido."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas de acciones y espacio despejado."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Elijan cuatro acciones suaves: palma, gesto, paso o toque en mesa."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Ordénenlas en una secuencia."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ensayen lentamente y cambien lo que impida participar."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Muestren la versión final y expliquen sus ajustes."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite movimientos sentados y señales visuales; evita ruido excesivo."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Secuenciación motora y ajuste al ritmo del equipo."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "50",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "31. El puente cooperativo"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Compartir decisiones y responsabilidades de forma justa."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Bloques, cartón y dos bases estables."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Propón construir un puente de mesa para una figura, nunca personas."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Acuerden roles que puedan cambiar."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ante un problema, cada uno aporta una idea antes de elegir."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Revisen si participaron todas las voces y roten roles."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece funciones equivalentes; no reserves siempre tareas pasivas a quien necesita apoyo."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Acuerdos, escucha y cambios en el reparto de tareas."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "51",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "32. El consejo de las soluciones"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Proponer acuerdos ante un conflicto ficticio."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Caso: dos grupos quieren usar el mismo espacio."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Lean el caso sin asociarlo a compañeros reales."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Identifiquen qué necesita cada parte y qué información falta."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Propongan dos acuerdos y valoren consecuencias concretas."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Representen uno y revisen si incluye a ambos grupos."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite respuestas anónimas o visuales; no exijas representar conflictos personales."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Distinción entre necesidades y culpas; explicación del acuerdo."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "52",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "33. El mapa de nuestros apoyos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Ofrecer y pedir ayuda sin etiquetar a las personas."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas de tareas ficticias y mural."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Plantea tareas: entender una consigna, mover materiales o iniciar un diálogo."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Propongan qué apoyo haría accesible cada tarea."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Construyan un mapa de apoyos sin nombres ni listas de dificultades."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Practiquen «¿quieres ayuda y de qué manera?»."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Incluye formas diversas de comunicación y movilidad; no solicites revelar necesidades propias."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Propuestas de ayuda y respeto a la decisión del otro."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "53",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "34. Laboratorio de clasificaciones"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Clasificar por dos criterios y justificar decisiones."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Bloques diversos y tabla de doble entrada."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Elijan dos criterios, como forma y color."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Rotulen filas y columnas."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ubiquen las piezas y expliquen un caso dudoso."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Cambien un criterio y revisen qué piezas se mueven."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa contraste, relieve o etiquetas verbales; reduce categorías antes de ampliar."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Uso simultáneo de criterios y argumentos concretos."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "54",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "35. Lo mismo, de otra forma"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar conservación de cantidad y reversibilidad."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Dos grupos de ocho bloques grandes iguales."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Dispongan dos filas iguales y comprueben cantidades."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Separen una fila sin añadir ni retirar piezas y pregunten qué cambió."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Justifiquen y comprueben contando o emparejando."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Vuelvan a la disposición inicial y expliquen qué se conserva."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa menos piezas o conteo con apoyo; no etiquetes una etapa por el resultado."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Estrategias de comprobación y explicación del cambio espacial."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "55",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "36. Orden y pistas"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones concretas."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "7 a 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Construir una seriación mediante comparaciones."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Cinco tiras de cartón de longitudes distintas."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Comparen dos tiras."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Organicen todas de menor a mayor."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Retira una y pregunta dónde vuelve a encajar."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Añadan una tira nueva y expliquen su lugar."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa relieve y diferencias claras; permite indicar mientras otro mueve."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Relaciones de comparación y razones para insertar una pieza."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "56",
+  "seccion": "ETAPAS DE PIAGET",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Capítulo 4. Operaciones formales"
+   },
+   {
+    "t": "campo",
+    "k": "Edad de referencia",
+    "x": "Desde los 11 años, aproximadamente"
+   },
+   {
+    "t": "p",
+    "x": "Se amplían las posibilidades de razonar sobre hipótesis, relaciones y alternativas. La abstracción no aparece de manera uniforme en todos los temas; siguen siendo útiles ejemplos y apoyos concretos."
+   },
+   {
+    "t": "campo",
+    "k": "Papel del docente",
+    "x": "Invitar a argumentar, anticipar consecuencias y revisar hipótesis. No asumir pensamiento abstracto solo por edad."
+   },
+   {
+    "t": "h2",
+    "x": "Doce experiencias para participar"
+   },
+   {
+    "t": "p",
+    "x": "3 comunicativas, 3 motoras, 3 socioafectivas y 3 cognitivas."
+   },
+   {
+    "t": "campo",
+    "k": "Base pedagógica",
+    "x": "Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "OpenStax, s. f.; NAEYC, s. f. Para primera infancia: UNICEF, s. f.; MEN, s. f. Las aplicaciones a las fichas son propuestas de esta cartilla."
+   }
+  ]
+ },
+ {
+  "num": "57",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "37. Debate con posibilidades"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Argumentar y considerar objeciones en una situación hipotética."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Pregunta: «¿Qué pasaría si el colegio cambiara todos los libros por pantallas?»."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Distingan la hipótesis de lo que sucede hoy."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Preparen una postura, dos razones y una objeción."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Intercambien argumentos con turnos."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Revisen una razón y señalen qué datos necesitarían."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite debate escrito y portavoz voluntario; no asumas pensamiento abstracto por edad."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Relación entre postura, razones y contraargumentos."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "58",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "38. Una idea, dos públicos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Adaptar una explicación a distintas audiencias."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tema sobre reducir residuos y dos perfiles de audiencia."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Elijan una propuesta y sus razones."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Redacten una versión para niños pequeños y otra para una asamblea escolar."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Comparen vocabulario, ejemplos e imágenes."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Pidan a otra pareja que explique qué entendió y revisen."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece plantillas, dictado y comunicación visual; respeta variedades lingüísticas."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Cambio del lenguaje sin alterar la idea central."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "59",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "39. Consejo editorial"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Comunicativa."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Distinguir afirmación, evidencia y conclusión."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas: «me gusta leer en el patio»; «en una encuesta simulada 6 de 10 eligieron patio»; «todo el colegio prefiere patio»."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Lean y clasifiquen opinión, dato simulado y conclusión."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Pregunten si diez respuestas permiten hablar por todo el colegio."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Expliquen qué información adicional haría falta."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Redacten una nota que distinga lo supuesto de lo comprobado."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa lectura accesible o categorías visuales; el dato debe seguir rotulado como simulado."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Identificación de límites sin presentar datos inventados como reales."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "60",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "40. Diseñamos un circuito accesible"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Planificar y ajustar una secuencia motora accesible."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Plano, marcas de suelo y tarjetas de movimientos suaves."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Definan tres estaciones sin carreras ni alturas."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Anticipen barreras de espacio, postura y señalización."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Prueben formas voluntarias de movimiento sin vendas ni simulación de discapacidades."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Modifiquen el plano y expliquen mejoras."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece rutas de mesa y movimientos sentados; consulta preferencias individuales."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Coordinación y cambios que amplían la participación."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "61",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "41. Secuencias que cambian"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Modificar un plan motor a partir de una regla condicional."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tarjetas de gestos y señales de círculo y línea."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Creen una secuencia de cuatro gestos suaves."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Acuerden: si aparece círculo, invertir orden, y si aparece línea, repetir."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Ensayen despacio con pausas."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Inventen otra regla sin dolor ni sobrecarga."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Reduce la secuencia y adapta gestos y señales; nadie queda eliminado."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Planificación motora y cambio de secuencia, no velocidad."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "62",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "42. El prototipo que se maneja"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Motora."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Coordinar acciones manuales al construir y revisar un mecanismo."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Cartón precortado, cinta y pestañas grandes."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Diseñen una tarjeta desplegable que se abra con pestaña."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Dibujen el plan y organicen piezas."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Construyan y cambien un pliegue cada vez al probar."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Expliquen qué ajuste facilitó abrirla y documenten aportes."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece piezas preparadas y agarres anchos; permite dirigir sin manipular."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Coordinación bimanual y revisiones funcionales."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "63",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "43. ¿Qué sería justo?"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Examinar decisiones de grupo desde perspectivas diversas."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Caso: hay menos materiales que equipos y distintos apoyos disponibles."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Identifiquen afectados y posibles necesidades."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Comparen repartir lo mismo con ofrecer apoyos diferentes para participar."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Propongan una regla y anticipen una objeción."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Revisen si excluye a alguien y mejórenla."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite escritura o persona de apoyo; no pidas revelar diagnósticos o situación económica."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Consideración de perspectivas y argumentos sobre inclusión."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "64",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "44. Proyecto con acuerdos"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Organizar una tarea con responsabilidad compartida y revisión."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Hoja de acuerdos para una exposición de aula."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Definan meta y tareas concretas."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Cada persona elige rol y forma de pedir apoyo."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Realicen una parte y revisen obstáculos sin culpar."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Ajusten roles y tiempos dejando acuerdos por escrito."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Ofrece tareas equivalentes y comunicación accesible; evita votar para excluir."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Cumplimiento y renegociación respetuosa de acuerdos."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "65",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "45. El círculo de las decisiones"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Socioafectiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Anticipar consecuencias sociales antes de decidir."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Caso ficticio sobre compartir una foto ajena."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Plantea el caso sin imágenes reales ni datos identificables."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Identifiquen personas afectadas y consecuencias posibles."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Propongan alternativas respetuosas del consentimiento."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Elijan una y acuerden a quién pedir ayuda."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Permite pasar o responder de forma anónima; no solicites experiencias personales."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Perspectiva de otros y razones para proteger privacidad."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "66",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "46. Hipótesis para el rincón lector"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Formular y contrastar una hipótesis sencilla sobre el entorno."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Plano, hoja de registro y señales de papel."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Identifiquen una dificultad: encontrar libros por tema."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Formulen «si añadimos señales claras, encontraremos libros con menos ayuda»."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Comparen una búsqueda antes y después manteniendo tarea y materiales similares, con participación voluntaria."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Revisen resultados y límites sin atribuir todo cambio a las señales."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Usa libros al alcance y formatos accesibles; registra ayuda sin nombres."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Hipótesis, registro anónimo, explicación y límites."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "67",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "47. Puentes de papel, una variable"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Contrastar hipótesis controlando una variable."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Hojas iguales, soportes estables y bloques grandes ligeros."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Predigan si una hoja plana o plegada sostiene más bloques."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Acuerden cambiar solo el plegado manteniendo papel y distancia."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Prueben a poca altura sobre mesa con pocos bloques, sin que nadie se suba."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Repitan una vez y contrasten con la predicción."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Prepara pliegues y permite dirigir; ofrece registro con símbolos."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Predicción, variable elegida, observaciones y explicación."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "68",
+  "seccion": "FICHA PEDAGÓGICA",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "48. Todas las rutas posibles"
+   },
+   {
+    "t": "campo",
+    "k": "Etapa",
+    "x": "Operaciones formales."
+   },
+   {
+    "t": "campo",
+    "k": "Edad aproximada",
+    "x": "Desde 11 años."
+   },
+   {
+    "t": "campo",
+    "k": "Dimensión principal",
+    "x": "Cognitiva."
+   },
+   {
+    "t": "campo",
+    "k": "Objetivo pedagógico",
+    "x": "Explorar combinaciones con un procedimiento sistemático."
+   },
+   {
+    "t": "campo",
+    "k": "Materiales",
+    "x": "Tres tarjetas de inicio y dos finales de cuento."
+   },
+   {
+    "t": "h2",
+    "x": "Desarrollo paso a paso"
+   },
+   {
+    "t": "paso",
+    "n": "1",
+    "x": "Pregunten cuántos relatos se pueden formar."
+   },
+   {
+    "t": "paso",
+    "n": "2",
+    "x": "Representen combinaciones en tabla o árbol."
+   },
+   {
+    "t": "paso",
+    "n": "3",
+    "x": "Comprueben si faltan o se repiten y expliquen el método."
+   },
+   {
+    "t": "paso",
+    "n": "4",
+    "x": "Añadan una opción y anticipen el cambio."
+   },
+   {
+    "t": "campo",
+    "k": "Adaptaciones inclusivas",
+    "x": "Empieza con dos opciones y permite manipular, dictar o usar tabla guiada."
+   },
+   {
+    "t": "campo",
+    "k": "Evidencia para observar",
+    "x": "Sistematicidad y justificación, no solo número final."
+   },
+   {
+    "t": "p",
+    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
+   }
+  ]
+ },
+ {
+  "num": "69",
+  "seccion": "INTERACCIÓN",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Retos para quien lee"
+   },
+   {
+    "t": "h2",
+    "x": "1. Una experiencia, cuatro miradas"
+   },
+   {
+    "t": "p",
+    "x": "Elige una ficha e identifica acciones comunicativas, motoras, socioafectivas y cognitivas. ¿Por qué una dimensión principal no excluye las demás?"
+   },
+   {
+    "t": "h2",
+    "x": "2. Cambia una barrera"
+   },
+   {
+    "t": "p",
+    "x": "Una consigna solo se presenta hablando y alguien necesita apoyo visual. Dibuja o escribe otra forma de comunicarla sin reducir su propósito."
+   },
+   {
+    "t": "h2",
+    "x": "3. Observación o interpretación"
+   },
+   {
+    "t": "p",
+    "x": "Compara «colocó dos bloques y pidió ayuda señalando» con «no sabe construir». ¿Cuál describe lo ocurrido? Reescribe la segunda sin etiquetar."
+   },
+   {
+    "t": "h2",
+    "x": "4. Revisa una hipótesis"
+   },
+   {
+    "t": "p",
+    "x": "Elige una ficha del capítulo 4. Escribe qué crees que pasará, cómo lo observarías y qué otra explicación podría haber."
+   },
+   {
+    "t": "p",
+    "x": "Orientaciones: una experiencia integra dimensiones; adaptar cambia acceso y apoyos; observar exige describir acciones; una hipótesis se puede revisar y no equivale a un hecho."
+   }
+  ]
+ },
+ {
+  "num": "70",
+  "seccion": "ACOMPAÑAMIENTO",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Recomendaciones para el docente"
+   },
+   {
+    "t": "li",
+    "x": "Conoce al grupo y consulta a las familias sobre intereses y apoyos útiles, sin pedir información privada innecesaria."
+   },
+   {
+    "t": "li",
+    "x": "Ofrece materiales abiertos y tiempo para explorar. El juego y el arte tienen sentido por sí mismos."
+   },
+   {
+    "t": "li",
+    "x": "Ajusta opciones, ruido, luz, altura de mesa y tamaño de piezas. Pregunta antes de dar ayuda física."
+   },
+   {
+    "t": "li",
+    "x": "Presenta consignas con demostración, objetos, imágenes o palabras. Comprueba comprensión sin poner a nadie en evidencia."
+   },
+   {
+    "t": "li",
+    "x": "No obligues a tocar, hablar en público, mirar a los ojos o contar emociones. Hay distintas formas de participar."
+   },
+   {
+    "t": "li",
+    "x": "Revisa espacio y materiales. Supervisa e interrumpe ante riesgo, dolor, fatiga o malestar."
+   },
+   {
+    "t": "li",
+    "x": "Registra procesos y apoyos, no rankings. No atribuyas diagnósticos a partir del juego."
+   },
+   {
+    "t": "li",
+    "x": "Usa imágenes o grabaciones solo con permisos y normas institucionales. No publiques datos de menores sin autorización."
+   },
+   {
+    "t": "campo",
+    "k": "Sustento",
+    "x": "NAEYC, s. f.; UNICEF, s. f.; MEN, s. f.; CPSC, s. f."
+   }
+  ]
+ },
+ {
+  "num": "71",
+  "seccion": "HERRAMIENTA PARA EL DOCENTE",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Registro de observación"
+   },
+   {
+    "t": "p",
+    "x": "Plantilla para después de una experiencia. Es un recurso de planeación, no una prueba diagnóstica."
+   },
+   {
+    "t": "linea",
+    "x": "Fecha y actividad:"
+   },
+   {
+    "t": "linea",
+    "x": "Código interno del participante o grupo, sin nombre público:"
+   },
+   {
+    "t": "linea",
+    "x": "Propósito observado:"
+   },
+   {
+    "t": "linea",
+    "x": "Qué hizo o comunicó: descripción concreta:"
+   },
+   {
+    "t": "linea",
+    "x": "Contexto, materiales y apoyos:"
+   },
+   {
+    "t": "linea",
+    "x": "Qué cambió respecto a una experiencia comparable:"
+   },
+   {
+    "t": "linea",
+    "x": "Ajuste para la próxima vez:"
+   },
+   {
+    "t": "h2",
+    "x": "Ejemplo ficticio, no resultado real"
+   },
+   {
+    "t": "p",
+    "x": "En la actividad 06, colocó dos bloques con la base estable; al caer uno señaló al adulto. Después eligió volver a intentar. Se ofreció una pieza más ligera. La próxima vez se mantendrá la base y se observará si vuelve a elegirla."
+   },
+   {
+    "t": "p",
+    "x": "Evita «es torpe» o «no puede aprender». Describe acción, apoyo y siguiente decisión pedagógica."
+   }
+  ]
+ },
+ {
+  "num": "72",
+  "seccion": "REFLEXIÓN",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Cierre: acompañar sin uniformar"
+   },
+   {
+    "t": "p",
+    "x": "Comprender el desarrollo no significa encajar a todos en una misma secuencia de tareas. Significa observar cómo participan, reconocer lo que ya hacen y abrir oportunidades para explorar otras posibilidades."
+   },
+   {
+    "t": "p",
+    "x": "Piaget ayuda a formular preguntas sobre acción, representación y razonamiento. Su uso pedagógico requiere prudencia: la edad no determina por sí sola qué puede pensar o aprender una persona."
+   },
+   {
+    "t": "p",
+    "x": "La inclusión se concreta en decisiones pequeñas: cambiar una consigna, ampliar una imagen, respetar una pausa o aceptar un gesto como respuesta. Así se conserva el propósito y se amplía el acceso."
+   },
+   {
+    "t": "p",
+    "x": "Esta cartilla cobra sentido cuando el docente la adapta al grupo, escucha iniciativas y revisa sus propuestas a partir de lo observado. El centro no es terminar todas las fichas, sino cuidar experiencias con sentido y participación."
+   },
+   {
+    "t": "p",
+    "x": "Para seguir pensando: ¿qué cambiaría de mi planeación si, antes de preguntar quién no pudo, me preguntara qué barrera puedo retirar?"
+   }
+  ]
+ },
+ {
+  "num": "73",
+  "seccion": "REFERENCIAS",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Bibliografía y fuentes"
+   },
+   {
+    "t": "p",
+    "x": "Guía de la asignatura. (s. f.). Crea tu cartilla pedagógica [presentación de Canva compartida por la estudiante]. Autoría no identificada en la vista consultada."
+   },
+   {
+    "t": "url",
+    "x": "https://www.canva.com/design/DAHYre_l5Bg/6hrYroK2YRqKveEeR0QUQQ/view"
+   },
+   {
+    "t": "p",
+    "x": "Ministerio de Educación Nacional de Colombia [MEN]. (s. f.). Actividades rectoras de la primera infancia y de la educación inicial."
+   },
+   {
+    "t": "url",
+    "x": "https://www.mineducacion.gov.co/portal/Educacion-inicial/Sistema-de-Educacion-Inicial/178032:Actividades-rectoras-de-la-primera-infancia-y-de-la-educacion-inicial"
+   },
+   {
+    "t": "p",
+    "x": "Ministerio de Educación Nacional de Colombia [MEN]. (2014). Documento N.º 21: El arte en la educación inicial."
+   },
+   {
+    "t": "url",
+    "x": "https://www.mineducacion.gov.co/portal/men/Publicaciones/Documentos/341813:Documento-N-21-El-arte-en-la-educacion-inicial"
+   },
+   {
+    "t": "p",
+    "x": "National Association for the Education of Young Children [NAEYC]. (s. f.). Core considerations to inform decision making."
+   },
+   {
+    "t": "url",
+    "x": "https://www.naeyc.org/resources/position-statements/dap/core-considerations"
+   }
+  ]
+ },
+ {
+  "num": "74",
+  "seccion": "REFERENCIAS",
+  "bloques": [
+   {
+    "t": "h1",
+    "x": "Bibliografía y fuentes (continuación)"
+   },
+   {
+    "t": "p",
+    "x": "OpenStax. (s. f.). 9.2 Lifespan theories. En Psychology 2e."
+   },
+   {
+    "t": "url",
+    "x": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories"
+   },
+   {
+    "t": "p",
+    "x": "UNICEF. (s. f.). Care for Child Development."
+   },
+   {
+    "t": "url",
+    "x": "https://www.unicef.org/documents/care-child-development"
+   },
+   {
+    "t": "p",
+    "x": "Organización Mundial de la Salud [OMS]. (2019). Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age."
+   },
+   {
+    "t": "url",
+    "x": "https://www.who.int/publications/i/item/9789241550536"
+   },
+   {
+    "t": "p",
+    "x": "U.S. Consumer Product Safety Commission [CPSC]. (s. f.). Toys."
+   },
+   {
+    "t": "url",
+    "x": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Toys"
+   },
+   {
+    "t": "p",
+    "x": "Consulta web: 22 de octubre de 2026. Las definiciones son paráfrasis y síntesis pedagógicas, no citas textuales. Las fuentes respaldan conceptos generales; no se les atribuye autoría ni validación de las 48 propuestas. Esquemas originales elaborados para esta cartilla."
+   }
+  ]
+ }
+]

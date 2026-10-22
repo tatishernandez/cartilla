@@ -1,0 +1,347 @@
+:root {
+  --rosa: #ff8fab;
+  --rosa-fuerte: #ef476f;
+  --azul: #5aa9e6;
+  --amarillo: #ffd166;
+  --menta: #06d6a0;
+  --lila: #b8a1ff;
+  --papel: #fffaf0;
+  --tinta: #3d3346;
+  --suave: #7c6f86;
+  --mesa: #fdf1f4;
+  color-scheme: light;
+
+  /* Colores por etapa y por dimensión. */
+  --e1: #ff8a5b; /* sensoriomotora */
+  --e2: #f4b400; /* preoperacional */
+  --e3: #2bb39a; /* operaciones concretas */
+  --e4: #8f6fe0; /* operaciones formales */
+  --d-com: #5aa9e6;
+  --d-mot: #ff8a5b;
+  --d-soc: #ef6f9a;
+  --d-cog: #2bb39a;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; }
+
+body {
+  font-family: 'Nunito', system-ui, sans-serif;
+  color: var(--tinta);
+  background:
+    radial-gradient(circle, rgba(255, 143, 171, 0.18) 2px, transparent 2.5px) 0 0 / 26px 26px,
+    var(--mesa);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 14px 16px calc(14px + env(safe-area-inset-bottom));
+  overflow-x: hidden;
+}
+
+button { font: inherit; color: inherit; cursor: pointer; }
+
+/* ---------- Libro ---------- */
+.mesa {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* El libro abierto (dos páginas A4) cabe en la altura disponible. En
+   pantallas verticales se muestra una sola página (ver minWidth en main.js). */
+.caja-libro { width: min(100%, calc((100dvh - 120px) * 1.414)); }
+@media (orientation: portrait) {
+  .caja-libro { width: min(100%, calc((100dvh - 120px) * 0.707)); }
+}
+
+.pagina {
+  container-type: size;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* Marco de cuadritos (gingham) alrededor del papel, como un scrapbook.
+   Las medidas en cqw van en los hijos de .pagina, que es el contenedor. */
+.marco {
+  position: absolute;
+  inset: 0;
+  --cuadro: rgba(255, 143, 171, 0.42);
+  background-image:
+    linear-gradient(90deg, var(--cuadro) 50%, transparent 50%),
+    linear-gradient(var(--cuadro) 50%, transparent 50%);
+  background-size: 4.4cqw 4.4cqw;
+}
+.par .marco { --cuadro: rgba(90, 169, 230, 0.32); }
+
+/* Tamaño de referencia mientras se mide cuánto texto cabe en cada página. */
+.libro.midiendo .pagina { width: 500px; height: 707px; margin-bottom: 8px; }
+
+.papel {
+  position: absolute;
+  inset: 5.5cqw;
+  background: var(--papel);
+  border-radius: 1.4cqw;
+  box-shadow: 0 0.6cqw 1.8cqw rgba(80, 40, 60, 0.18);
+  padding: 4cqw 5.5cqw 3cqw;
+  display: flex;
+  flex-direction: column;
+  font-size: calc(2.55cqw * var(--escala, 1));
+  line-height: 1.42;
+}
+
+.cabecera {
+  margin: 0 0 1.6cqw;
+  font-size: 2cqw;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--suave);
+}
+.cabecera span {
+  background: var(--amarillo);
+  padding: 0.4cqw 1.6cqw;
+  border-radius: 99px;
+  color: var(--tinta);
+}
+
+.contenido { flex: 1; min-height: 0; overflow: hidden; }
+
+.pie {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.2cqw;
+  font-size: 2.1cqw;
+}
+.pie .num {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+  background: var(--rosa);
+  color: #fff;
+  min-width: 5.6cqw;
+  height: 5.6cqw;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.impar .pie { flex-direction: row-reverse; }
+
+.ir {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--rosa-fuerte);
+  font-weight: 800;
+  text-decoration: underline dotted;
+}
+.volver { font-size: 2.1cqw; }
+
+/* Pegatinas en las esquinas del marco. */
+.pegatina { position: absolute; width: 12cqw; height: 12cqw; z-index: 2; pointer-events: none; filter: drop-shadow(0 0.4cqw 0.5cqw rgba(0,0,0,.18)); }
+.pegatina svg { width: 100%; height: 100%; }
+.p1 { top: 0.6cqw; right: 1cqw; transform: rotate(10deg); }
+.p2 { bottom: 0.6cqw; left: 1cqw; transform: rotate(-12deg); }
+.impar .p1 { right: auto; left: 1cqw; }
+.impar .p2 { left: auto; right: 1cqw; }
+
+/* ---------- Tipografía ---------- */
+.h1, .titulo {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+  line-height: 1.05;
+  margin: 0 0 1.6cqw;
+  color: var(--rosa-fuerte);
+  font-size: 2.6em;
+}
+.h2 {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+  font-size: 1.35em;
+  margin: 1.4cqw 0 0.6cqw;
+  color: var(--azul);
+}
+.contenido p { margin: 0 0 0.75em; }
+
+.vinetas { margin: 0 0 0.8em; padding-left: 1.2em; }
+.vinetas li { margin-bottom: 0.45em; }
+.vinetas li::marker { content: '✿  '; color: var(--rosa); }
+
+.campo { margin: 0 0 0.7em; }
+.campo b { color: var(--rosa-fuerte); }
+.campo-seguridad {
+  background: #fff3c9;
+  border: 0.3cqw dashed var(--amarillo);
+  border-radius: 1.4cqw;
+  padding: 1.2cqw 1.8cqw;
+}
+.campo-sustento, .campo-esquema-original { font-size: 0.86em; color: var(--suave); }
+.campo-sustento b, .campo-esquema-original b { color: var(--suave); }
+
+.esquema { display: block; width: 100%; aspect-ratio: 1320 / 260; border-radius: 1.2cqw; margin: 0.4em 0 0.6em; background: #fff; }
+
+.url { font-size: 0.82em; overflow-wrap: anywhere; margin-top: -0.4em !important; }
+.url a { color: var(--azul); }
+
+/* ---------- Portada ---------- */
+.portada .papel { padding: 6cqw 6.5cqw 5cqw; text-align: center; }
+.portada .titulo { font-size: 4.6em; margin-top: 2cqw; color: var(--rosa-fuerte); }
+.portada .titulo + p { font-size: 1.25em; font-weight: 800; color: var(--tinta); }
+.portada .h2 {
+  display: inline-block;
+  background: var(--azul);
+  color: #fff;
+  padding: 0.3em 1em;
+  border-radius: 99px;
+  font-size: 1.15em;
+  transform: rotate(-1.5deg);
+}
+.portada .h2 + p { color: var(--suave); }
+.dato {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 1.6cqw;
+  text-align: left;
+  padding: 1cqw 0;
+  border-bottom: 0.25cqw dotted #e9cfd8;
+}
+.dato b { color: var(--rosa-fuerte); }
+.portada .esquema { margin-top: 3cqw; }
+.portada .pegatina { width: 16cqw; height: 16cqw; }
+
+/* ---------- Índice ---------- */
+.navegacion .entrada {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.4em;
+  margin: 0 0 0.35em;
+  padding-bottom: 0.35em;
+  border-bottom: 0.25cqw dotted #e9cfd8;
+  font-weight: 700;
+}
+.navegacion .entrada .ir { font-family: 'Baloo 2', sans-serif; font-size: 1.1em; }
+.navegacion .entrada + p:not(.entrada) { margin-top: 1em; color: var(--suave); font-style: italic; }
+
+/* ---------- Conceptos ---------- */
+.conceptos-fundamentales .campo-definicion,
+.conceptos-fundamentales .campo-importancia-pedagogica,
+.conceptos-fundamentales .campo-ejemplo-en-el-aula {
+  background: #fff;
+  border-radius: 1.6cqw;
+  padding: 1.4cqw 2cqw;
+  border-left: 1.2cqw solid var(--rosa);
+}
+.conceptos-fundamentales .campo-importancia-pedagogica { border-left-color: var(--amarillo); }
+.conceptos-fundamentales .campo-ejemplo-en-el-aula { border-left-color: var(--azul); }
+
+/* ---------- Capítulos (etapas) ---------- */
+.etapa-1 { --etapa: var(--e1); }
+.etapa-2 { --etapa: var(--e2); }
+.etapa-3 { --etapa: var(--e3); }
+.etapa-4 { --etapa: var(--e4); }
+.etapas-de-piaget .papel { border-top: 3cqw solid var(--etapa); }
+.etapas-de-piaget .h1 { color: var(--etapa); font-size: 3.2em; }
+.etapas-de-piaget .campo-edad-de-referencia {
+  display: inline-block;
+  background: var(--etapa);
+  color: #fff;
+  border-radius: 99px;
+  padding: 0.3em 1em;
+  font-weight: 800;
+}
+.etapas-de-piaget .campo b { color: var(--etapa); }
+.etapas-de-piaget .campo-edad-de-referencia b { color: #fff; }
+.etapas-de-piaget .h2 { color: var(--etapa); }
+
+/* ---------- Fichas ---------- */
+.ficha-pedagogica .papel { border-top: 1.6cqw solid var(--etapa); }
+.ficha-cab { display: flex; align-items: center; gap: 2cqw; margin-bottom: 1.2cqw; }
+.insignia {
+  flex: none;
+  width: 10cqw;
+  height: 10cqw;
+  border-radius: 50%;
+  background: var(--etapa);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+  font-size: 4.6cqw;
+  box-shadow: 0 0 0 0.8cqw #fff, 0 0 0 1.2cqw var(--etapa);
+}
+.ficha-cab .h1 { margin: 0; font-size: 2.15em; color: var(--tinta); }
+.chips { display: flex; flex-wrap: wrap; gap: 0.8cqw; margin-bottom: 1.4cqw; }
+.chip {
+  border-radius: 99px;
+  padding: 0.25em 0.8em;
+  background: #fff;
+  border: 0.3cqw solid var(--etapa);
+  font-size: 0.9em;
+}
+.chip b { font-weight: 800; }
+.chip.dim-comunicativa { background: var(--d-com); border-color: var(--d-com); color: #fff; }
+.chip.dim-motora { background: var(--d-mot); border-color: var(--d-mot); color: #fff; }
+.chip.dim-socioafectiva { background: var(--d-soc); border-color: var(--d-soc); color: #fff; }
+.chip.dim-cognitiva { background: var(--d-cog); border-color: var(--d-cog); color: #fff; }
+.ficha-pedagogica .campo b { color: var(--etapa); }
+.ficha-pedagogica .h2 { color: var(--etapa); }
+
+.pasos { list-style: none; padding: 0; margin: 0 0 0.8em; display: grid; gap: 0.5em; }
+.paso { display: flex; gap: 0.7em; align-items: flex-start; }
+.paso .n {
+  flex: none;
+  width: 1.7em;
+  height: 1.7em;
+  border-radius: 0.5em;
+  background: var(--etapa, var(--azul));
+  color: #fff;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  transform: rotate(-4deg);
+}
+.ficha-pedagogica .campo-adaptaciones-inclusivas,
+.ficha-pedagogica .campo-evidencia-para-observar {
+  background: #fff;
+  border-radius: 1.4cqw;
+  padding: 1cqw 1.6cqw;
+}
+.ficha-pedagogica .contenido > p:last-child { font-size: 0.82em; color: var(--suave); font-style: italic; }
+
+/* ---------- Registro ---------- */
+.linea { display: flex; align-items: flex-end; gap: 0.6em; }
+.linea .raya { flex: 1; border-bottom: 0.25cqw solid #d9c7cf; min-width: 20%; height: 1em; }
+
+/* ---------- Controles ---------- */
+.controles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  background: #fff;
+  padding: 6px 8px;
+  border-radius: 999px;
+  box-shadow: 0 4px 14px rgba(120, 60, 90, 0.15);
+}
+.controles button {
+  border: 0;
+  background: var(--rosa);
+  color: #fff;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 999px;
+  font-size: 1.4rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.controles .indice-btn { font-size: 0.95rem; padding: 0 16px; background: var(--azul); }
+.contador { font-weight: 800; font-size: 0.9rem; min-width: 120px; text-align: center; }
+.ayuda { margin: 8px 0 0; font-size: 0.8rem; color: var(--suave); text-align: center; }
+
+@media (max-width: 420px) {
+  .contador { min-width: 96px; font-size: 0.8rem; }
+}
