@@ -178,17 +178,29 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: 1.4cqw;
   padding: 1.2cqw 1.8cqw;
 }
-.campo-sustento, .campo-esquema-original { font-size: 0.86em; color: var(--suave); }
-.campo-sustento b, .campo-esquema-original b { color: var(--suave); }
+.campo-sustento { font-size: 0.86em; color: var(--suave); }
+.campo-sustento b { color: var(--suave); }
 
-.esquema { display: block; width: 100%; aspect-ratio: 1320 / 260; border-radius: 1.2cqw; margin: 0.4em 0 0.6em; background: #fff; }
+.ilustracion {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1.6cqw;
+  margin: 0.4em 0 0.6em;
+  background: #f3ece4;
+  border: 0.8cqw solid #fff;
+  box-shadow: 0 0.4cqw 1.2cqw rgba(80, 40, 60, 0.16);
+}
+.campo-ilustracion-original { font-size: 0.86em; color: var(--suave); }
+.campo-ilustracion-original b { color: var(--suave); }
+.campo a, .contenido p a { color: var(--azul); overflow-wrap: anywhere; }
 
 .url { font-size: 0.82em; overflow-wrap: anywhere; margin-top: -0.4em !important; }
 .url a { color: var(--azul); }
 
 /* ---------- Portada ---------- */
 .portada .papel { padding: 6cqw 6.5cqw 5cqw; text-align: center; }
-.portada .titulo { font-size: 4.6em; margin-top: 2cqw; color: var(--rosa-fuerte); }
+.portada .titulo { font-size: 4.2em; color: var(--rosa-fuerte); }
 .portada .titulo + p { font-size: 1.25em; font-weight: 800; color: var(--tinta); }
 .portada .h2 {
   display: inline-block;
@@ -209,7 +221,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-bottom: 0.25cqw dotted #e9cfd8;
 }
 .dato b { color: var(--rosa-fuerte); }
-.portada .esquema { margin-top: 3cqw; }
+.portada .ilustracion { height: 24cqw; object-fit: cover; }
+.portada .ilustracion:first-child { margin: -1cqw 0 2cqw; transform: rotate(-1deg); }
+.portada .titulo { margin-top: 0; }
 .portada .pegatina { width: 16cqw; height: 16cqw; }
 
 /* ---------- Índice ---------- */
@@ -256,7 +270,31 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .etapas-de-piaget .campo-edad-de-referencia b { color: #fff; }
 .etapas-de-piaget .h2 { color: var(--etapa); }
 
+/* Ilustración de cada capítulo como encabezado. */
+.etapas-de-piaget .ilustracion:first-child { margin-top: 0; height: 26cqw; object-fit: cover; }
+
 /* ---------- Fichas ---------- */
+/* La ilustración va como foto pegada con cinta, al lado de los datos. */
+.foto {
+  float: right;
+  width: 44%;
+  margin: 0 0 1.4cqw 2.4cqw;
+  position: relative;
+  transform: rotate(2.5deg);
+}
+.foto .ilustracion { margin: 0; border-width: 1cqw; border-radius: 0.6cqw; }
+.foto::before {
+  content: '';
+  position: absolute;
+  top: -1.6cqw;
+  left: 50%;
+  width: 14cqw;
+  height: 3.6cqw;
+  transform: translateX(-50%) rotate(-4deg);
+  background: rgba(255, 209, 102, 0.75);
+  border-radius: 0.4cqw;
+  z-index: 1;
+}
 .ficha-pedagogica .papel { border-top: 1.6cqw solid var(--etapa); }
 .ficha-cab { display: flex; align-items: center; gap: 2cqw; margin-bottom: 1.2cqw; }
 .insignia {
@@ -310,7 +348,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: 1.4cqw;
   padding: 1cqw 1.6cqw;
 }
-.ficha-pedagogica .contenido > p:last-child { font-size: 0.82em; color: var(--suave); font-style: italic; }
 
 /* ---------- Registro ---------- */
 .linea { display: flex; align-items: flex-end; gap: 0.6em; }

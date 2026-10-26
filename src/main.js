@@ -4,6 +4,10 @@ import { STICKERS } from './stickers.js';
 
 const asset = (path) => import.meta.env.BASE_URL + path;
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// Enlaces dentro del texto (p. ej., el video de la ficha 03).
+const enlazar = (t) => esc(t).replace(/https?:\/\/[^\s<]+/g, (u) => `<a href="${u}" target="_blank" rel="noopener">${u}</a>`);
+const imagen = (b, clase = '') =>
+  `<img class="ilustracion ${clase}" src="${asset(b.src)}" width="${b.w}" height="${b.h}" alt="" />`;
 const slug = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 
 const INDICE = 1; // posición de la página «Contenido» (02)
@@ -29,13 +33,13 @@ function bloque(b, pag) {
     case 'paso': return `<li class="paso"><span class="n">${b.n}</span><span>${esc(b.x)}</span></li>`;
     case 'url': return `<p class="url"><a href="${esc(b.x)}" target="_blank" rel="noopener">${esc(b.x)}</a></p>`;
     case 'linea': return `<p class="linea"><span>${esc(b.x)}</span><span class="raya"></span></p>`;
-    case 'img': return `<img class="esquema" src="${asset(b.src)}" alt="" />`;
-    case 'campo': return `<div class="campo campo-${slug(b.k)}"><b>${esc(b.k)}.</b> ${esc(b.x)}</div>`;
+    case 'img': return imagen(b);
+    case 'campo': return `<div class="campo campo-${slug(b.k)}"><b>${esc(b.k)}.</b> ${enlazar(b.x)}</div>`;
     case 'dato': return `<div class="dato"><b>${esc(b.k)}</b><span>${
       Array.isArray(b.x) ? b.x.map(esc).join('<br />') : esc(b.x)}</span></div>`;
     default: return pag.seccion === 'NAVEGACIÓN' && /· \d/.test(b.x)
       ? `<p class="entrada">${conEnlaces(b.x)}</p>`
-      : `<p>${esc(b.x)}</p>`;
+      : `<p>${enlazar(b.x)}</p>`;
   }
 }
 
@@ -56,9 +60,12 @@ function cuerpo(pag) {
   return html;
 }
 
-// Ficha: el número y título van en la insignia; etapa, edad y dimensión como etiquetas.
+// Ficha: el número y título van en la insignia; etapa, edad y dimensión como
+// etiquetas; la ilustración, como foto pegada junto a ellas.
 function ficha(pag) {
-  const [h1, ...resto] = pag.bloques;
+  const [h1, ...todo] = pag.bloques;
+  const foto = todo.find((b) => b.t === 'img');
+  const resto = todo.filter((b) => b !== foto);
   const [, num, titulo] = h1.x.match(/^(\d+)\. (.*)$/);
   const chips = resto.filter((b) => ['Etapa', 'Edad aproximada', 'Dimensión principal'].includes(b.k));
   const dim = chips.find((b) => b.k === 'Dimensión principal');
@@ -67,6 +74,7 @@ function ficha(pag) {
       <span class="insignia">${num}</span>
       <h2 class="h1">${esc(titulo)}</h2>
     </header>
+    ${foto ? `<figure class="foto">${imagen(foto)}</figure>` : ''}
     <div class="chips">${chips.map((b) => `<span class="chip chip-${slug(b.k)}${
       b === dim ? ` dim-${slug(b.x)}` : ''}"><b>${esc(b.k)}:</b> ${esc(b.x)}</span>`).join('')}</div>
     ${cuerpo({ ...pag, bloques: resto.filter((b) => !chips.includes(b)) })}`;
@@ -102,7 +110,7 @@ async function ajustarLetra() {
   await Promise.all(['800 1em "Baloo 2"', '400 1em Nunito', '700 1em Nunito', '800 1em Nunito', 'italic 400 1em Nunito']
     .map((f) => document.fonts.load(f).catch(() => {})));
   await document.fonts.ready;
-  await Promise.all([...libro.querySelectorAll('img')].map((img) => img.decode().catch(() => {})));
+  // Las imágenes llevan width/height, así que su espacio se conoce sin descargarlas.
   libro.classList.add('midiendo');
   for (const pag of libro.querySelectorAll('.pagina')) {
     // La escala va en .papel: StPageFlip reescribe el style de .pagina.

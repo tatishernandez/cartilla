@@ -4,6 +4,12 @@
   "seccion": "PORTADA",
   "bloques": [
    {
+    "t": "img",
+    "src": "img/image1.jpg",
+    "w": 1800,
+    "h": 719
+   },
+   {
     "t": "titulo",
     "x": "Jugar, explorar y crecer"
    },
@@ -24,7 +30,7 @@
     "k": "Integrantes",
     "x": [
      "Yenny Cecilia Ramos Trochez",
-     "Ghensy Tatiana Hernandez Gonzalez"
+     "Ghensy Tatiana Hernández González"
     ]
    },
    {
@@ -43,13 +49,20 @@
     "x": "UNIVERSIDAD INCCA DE COLOMBIA"
    },
    {
+    "t": "dato",
+    "k": "Año · Curso",
+    "x": "2026 · Curso 3C"
+   },
+   {
     "t": "img",
-    "src": "img/image1.png"
+    "src": "img/image2.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "cuatro dimensiones que se articulan en la experiencia."
+    "k": "Ilustración original",
+    "x": "Cuatro dimensiones que se articulan en la experiencia infantil."
    }
   ]
  },
@@ -108,10 +121,6 @@
    {
     "t": "p",
     "x": "Bibliografía y fuentes · 73-74"
-   },
-   {
-    "t": "p",
-    "x": "Las fichas son las páginas de actividades de cada capítulo. No es necesario duplicarlas en otra sección."
    }
   ]
  },
@@ -133,11 +142,11 @@
    },
    {
     "t": "p",
-    "x": "La organización por las cuatro etapas de Piaget responde a la guía de la asignatura. Los dos últimos capítulos se dirigen a escolares y adolescentes; integrando asi las cuatro etapas."
+    "x": "La organización por las cuatro etapas de Piaget responde a la guía de la asignatura. Los dos últimos capítulos se dirigen a escolares y adolescentes, integrando así las cuatro etapas."
    },
    {
     "t": "p",
-    "x": "Las actividades son propuestas originales para esta cartilla, apoyadas en las fuentes del final. Algunas retoman ideas generales de los ejemplos de la guía: exploración sensorial, teatro, clasificación y mejora del entorno.  "
+    "x": "Las actividades son propuestas originales para esta cartilla, apoyadas en las fuentes del final. Algunas retoman ideas generales de los ejemplos de la guía: exploración sensorial, teatro, clasificación y mejora del entorno."
    }
   ]
  },
@@ -181,6 +190,10 @@
    {
     "t": "p",
     "x": "Ajusta los tiempos a la participación, sin competencias ni duraciones rígidas."
+   },
+   {
+    "t": "p",
+    "x": "Todas las fichas retoman la base pedagógica de su capítulo. Son propuestas originales de esta cartilla, no aplicadas ni evaluadas."
    }
   ]
  },
@@ -213,17 +226,19 @@
    },
    {
     "t": "img",
-    "src": "img/image2.png"
+    "src": "img/image3.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "NAEYC, s. f.; MEN, s. f.."
+    "x": "NAEYC, s. f.; MEN, s. f."
    }
   ]
  },
@@ -256,17 +271,19 @@
    },
    {
     "t": "img",
-    "src": "img/image3.png"
+    "src": "img/image4.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "UNICEF, s. f.; NAEYC, s. f.."
+    "x": "UNICEF, s. f.; NAEYC, s. f."
    }
   ]
  },
@@ -299,17 +316,19 @@
    },
    {
     "t": "img",
-    "src": "img/image4.png"
+    "src": "img/image5.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "MEN, s. f.."
+    "x": "MEN, s. f."
    }
   ]
  },
@@ -342,17 +361,19 @@
    },
    {
     "t": "img",
-    "src": "img/image5.png"
+    "src": "img/image6.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "MEN, 2014; UNICEF, s. f.."
+    "x": "MEN, 2014; UNICEF, s. f."
    }
   ]
  },
@@ -385,12 +406,14 @@
    },
    {
     "t": "img",
-    "src": "img/image6.png"
+    "src": "img/image7.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
@@ -428,12 +451,14 @@
    },
    {
     "t": "img",
-    "src": "img/image7.png"
+    "src": "img/image8.jpg",
+    "w": 1320,
+    "h": 440
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
@@ -471,17 +496,19 @@
    },
    {
     "t": "img",
-    "src": "img/image8.png"
+    "src": "img/image9.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "MEN, s. f.; UNICEF, s. f.."
+    "x": "MEN, s. f.; UNICEF, s. f."
    }
   ]
  },
@@ -514,17 +541,19 @@
    },
    {
     "t": "img",
-    "src": "img/image1.png"
+    "src": "img/image2.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "Guía de la asignatura, s. f.; UNICEF, s. f.."
+    "x": "Guía de la asignatura, s. f.; UNICEF, s. f."
    }
   ]
  },
@@ -557,17 +586,19 @@
    },
    {
     "t": "img",
-    "src": "img/image9.png"
+    "src": "img/image10.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "UNICEF, s. f.; MEN, s. f.."
+    "x": "UNICEF, s. f.; MEN, s. f."
    }
   ]
  },
@@ -600,17 +631,19 @@
    },
    {
     "t": "img",
-    "src": "img/image10.png"
+    "src": "img/image11.jpg",
+    "w": 1320,
+    "h": 440
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "UNICEF, s. f.; NAEYC, s. f.."
+    "x": "UNICEF, s. f.; NAEYC, s. f."
    }
   ]
  },
@@ -643,17 +676,19 @@
    },
    {
     "t": "img",
-    "src": "img/image11.png"
+    "src": "img/image12.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "UNICEF, s. f.; NAEYC, s. f.."
+    "x": "UNICEF, s. f.; NAEYC, s. f."
    }
   ]
  },
@@ -686,17 +721,19 @@
    },
    {
     "t": "img",
-    "src": "img/image12.png"
+    "src": "img/image13.jpg",
+    "w": 1320,
+    "h": 527
    },
    {
     "t": "campo",
-    "k": "Esquema original",
-    "x": "Organiza ideas relacionadas; no representa una secuencia obligatoria."
+    "k": "Ilustración original",
+    "x": "Imagen de apoyo para visualizar el concepto en la práctica infantil."
    },
    {
     "t": "campo",
     "k": "Sustento",
-    "x": "OpenStax, s. f.; UNICEF, s. f.."
+    "x": "OpenStax, s. f.; UNICEF, s. f."
    }
   ]
  },
@@ -704,6 +741,12 @@
   "num": "17",
   "seccion": "ETAPAS DE PIAGET",
   "bloques": [
+   {
+    "t": "img",
+    "src": "img/image14.jpg",
+    "w": 1800,
+    "h": 719
+   },
    {
     "t": "h1",
     "x": "Capítulo 1. Sensoriomotora"
@@ -721,6 +764,26 @@
     "t": "campo",
     "k": "Papel del docente",
     "x": "Acompañar y responder sin sobreestimular. No adelantar posturas ni imponer movimientos."
+   },
+   {
+    "t": "h2",
+    "x": "Rasgos clave de la etapa"
+   },
+   {
+    "t": "li",
+    "x": "Permanencia del objeto: comprender que lo que no se ve sigue existiendo."
+   },
+   {
+    "t": "li",
+    "x": "Coordinación de medios y fines: usar acciones para lograr algo, como acercar un juguete."
+   },
+   {
+    "t": "li",
+    "x": "Imitación diferida: repetir gestos o sonidos observados antes."
+   },
+   {
+    "t": "li",
+    "x": "Aprendizaje por acción repetida: ensayar variaciones sobre una misma experiencia."
    },
    {
     "t": "h2",
@@ -749,6 +812,12 @@
    {
     "t": "h1",
     "x": "01. Conversamos con sonidos"
+   },
+   {
+    "t": "img",
+    "src": "img/image15.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -808,10 +877,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Señal que inicia el intercambio y respuesta al turno del adulto."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -822,6 +887,12 @@
    {
     "t": "h1",
     "x": "02. Mi libro de rostros"
+   },
+   {
+    "t": "img",
+    "src": "img/image16.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -881,10 +952,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Imagen elegida y forma de comunicar el interés."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -895,6 +962,12 @@
    {
     "t": "h1",
     "x": "03. La canción que espera"
+   },
+   {
+    "t": "img",
+    "src": "img/image17.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -920,6 +993,11 @@
     "t": "campo",
     "k": "Materiales",
     "x": "Canción original: «Hola, hola, aquí estás; con tus manos saludarás»."
+   },
+   {
+    "t": "campo",
+    "k": "Recurso en video",
+    "x": "Canción de saludo «Hola, hola con las manos» (Canta Maestra): https://www.youtube.com/watch?v=iC-9PKGI4Mk"
    },
    {
     "t": "h2",
@@ -954,10 +1032,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Señales de anticipación y de deseo de continuar."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -968,6 +1042,12 @@
    {
     "t": "h1",
     "x": "04. Alcanzo mi juguete"
+   },
+   {
+    "t": "img",
+    "src": "img/image18.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1027,10 +1107,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Intentos de mirar, aproximar la mano y tocar; apoyo necesario."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1041,6 +1117,12 @@
    {
     "t": "h1",
     "x": "05. La pelota va y vuelve"
+   },
+   {
+    "t": "img",
+    "src": "img/image19.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1100,10 +1182,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Seguimiento, empuje y recepción a una distancia accesible."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1114,6 +1192,12 @@
    {
     "t": "h1",
     "x": "06. Construyo y derribo"
+   },
+   {
+    "t": "img",
+    "src": "img/image20.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1173,10 +1257,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Cómo toma, suelta y ajusta bloques."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1187,6 +1267,12 @@
    {
     "t": "h1",
     "x": "07. Hola, te veo"
+   },
+   {
+    "t": "img",
+    "src": "img/image21.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1246,10 +1332,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Señales observables de comodidad y respuesta del adulto."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1260,6 +1342,12 @@
    {
     "t": "h1",
     "x": "08. Mi objeto me acompaña"
+   },
+   {
+    "t": "img",
+    "src": "img/image22.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1319,10 +1407,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Apoyo que facilita la transición, sin medir rapidez de separación."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1333,6 +1417,12 @@
    {
     "t": "h1",
     "x": "09. Cuidamos al muñeco"
+   },
+   {
+    "t": "img",
+    "src": "img/image23.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1392,10 +1482,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Iniciativas y acciones de cuidado sin atribuir emociones no observadas."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1406,6 +1492,12 @@
    {
     "t": "h1",
     "x": "10. Busco lo que se esconde"
+   },
+   {
+    "t": "img",
+    "src": "img/image24.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1465,10 +1557,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Búsqueda, mirada o acción hacia el lugar de ocultación."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1479,6 +1567,12 @@
    {
     "t": "h1",
     "x": "11. Cesta de texturas seguras"
+   },
+   {
+    "t": "img",
+    "src": "img/image25.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1538,10 +1632,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Elecciones y acciones de exploración, sin exigir clasificar."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1552,6 +1642,12 @@
    {
     "t": "h1",
     "x": "12. Entra y sale"
+   },
+   {
+    "t": "img",
+    "src": "img/image26.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1611,10 +1707,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Acciones que repite y estrategias para recuperar objetos."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Exploración sensorial y acción; turnos tempranos; respuesta sensible a señales. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1622,6 +1714,12 @@
   "num": "30",
   "seccion": "ETAPAS DE PIAGET",
   "bloques": [
+   {
+    "t": "img",
+    "src": "img/image27.jpg",
+    "w": 1800,
+    "h": 719
+   },
    {
     "t": "h1",
     "x": "Capítulo 2. Preoperacional"
@@ -1639,6 +1737,26 @@
     "t": "campo",
     "k": "Papel del docente",
     "x": "Ofrecer materiales abiertos. Las fichas se concentran en 3-6 o 4-6 años por sus demandas; con 2 años se simplifican y acompañan individualmente."
+   },
+   {
+    "t": "h2",
+    "x": "Rasgos clave de la etapa"
+   },
+   {
+    "t": "li",
+    "x": "Juego simbólico: un objeto representa otro y sostiene historias."
+   },
+   {
+    "t": "li",
+    "x": "Egocentrismo cognitivo: cuesta ponerse en el punto de vista de otra persona."
+   },
+   {
+    "t": "li",
+    "x": "Centración: la atención se fija en un solo aspecto de la situación."
+   },
+   {
+    "t": "li",
+    "x": "Pensamiento animista y mágico: dar vida a objetos o explicar por deseos."
    },
    {
     "t": "h2",
@@ -1667,6 +1785,12 @@
    {
     "t": "h1",
     "x": "13. El teatro de las voces"
+   },
+   {
+    "t": "img",
+    "src": "img/image28.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1726,10 +1850,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Ideas aportadas y conexión entre acciones del relato."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1740,6 +1860,12 @@
    {
     "t": "h1",
     "x": "14. El mensaje viajero"
+   },
+   {
+    "t": "img",
+    "src": "img/image29.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1799,10 +1925,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Relación entre intención y comprensión del mensaje."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1813,6 +1935,12 @@
    {
     "t": "h1",
     "x": "15. La bolsa de las historias"
+   },
+   {
+    "t": "img",
+    "src": "img/image30.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1872,10 +2000,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Vocabulario, gestos y conexiones narrativas, sin comparar niños."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1886,6 +2010,12 @@
    {
     "t": "h1",
     "x": "16. Camino de animales"
+   },
+   {
+    "t": "img",
+    "src": "img/image31.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -1945,10 +2075,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Ajuste al espacio y control del movimiento, no rapidez."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -1959,6 +2085,12 @@
    {
     "t": "h1",
     "x": "17. El mural de caminos"
+   },
+   {
+    "t": "img",
+    "src": "img/image32.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2018,10 +2150,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Uso funcional del material y decisiones del trazo."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2032,6 +2160,12 @@
    {
     "t": "h1",
     "x": "18. La ciudad de bloques"
+   },
+   {
+    "t": "img",
+    "src": "img/image33.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2091,10 +2225,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Ajustes de fuerza y coordinación durante la construcción."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2105,6 +2235,12 @@
    {
     "t": "h1",
     "x": "19. El clima de mis emociones"
+   },
+   {
+    "t": "img",
+    "src": "img/image34.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2164,10 +2300,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Formas de comunicar necesidades y apoyos elegidos."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2178,6 +2310,12 @@
    {
     "t": "h1",
     "x": "20. La tienda de los turnos"
+   },
+   {
+    "t": "img",
+    "src": "img/image35.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2237,10 +2375,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Peticiones de turno, negociación y uso de ayuda."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2251,6 +2385,12 @@
    {
     "t": "h1",
     "x": "21. El jardín que hacemos juntos"
+   },
+   {
+    "t": "img",
+    "src": "img/image36.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2310,10 +2450,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Cooperación y reconocimiento de aportes, no calidad estética."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2324,6 +2460,12 @@
    {
     "t": "h1",
     "x": "22. La caja de las transformaciones"
+   },
+   {
+    "t": "img",
+    "src": "img/image37.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2383,10 +2525,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Sustituciones simbólicas e ideas que aparecen."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2397,6 +2535,12 @@
    {
     "t": "h1",
     "x": "23. Ordenamos el mundo cercano"
+   },
+   {
+    "t": "img",
+    "src": "img/image38.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2456,10 +2600,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Criterio elegido y cambios con apoyo."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2470,6 +2610,12 @@
    {
     "t": "h1",
     "x": "24. ¿Qué pasó primero?"
+   },
+   {
+    "t": "img",
+    "src": "img/image39.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2529,10 +2675,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Relaciones temporales y explicaciones, no solo orden final."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Representación simbólica y juego; múltiples lenguajes; participación con apoyos. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2540,6 +2682,12 @@
   "num": "43",
   "seccion": "ETAPAS DE PIAGET",
   "bloques": [
+   {
+    "t": "img",
+    "src": "img/image40.jpg",
+    "w": 1800,
+    "h": 719
+   },
    {
     "t": "h1",
     "x": "Capítulo 3. Operaciones concretas"
@@ -2557,6 +2705,26 @@
     "t": "campo",
     "k": "Papel del docente",
     "x": "Pedir razones, permitir manipulación y contrastar estrategias, sin etiquetar capacidades por un resultado."
+   },
+   {
+    "t": "h2",
+    "x": "Rasgos clave de la etapa"
+   },
+   {
+    "t": "li",
+    "x": "Conservación: la cantidad no cambia si solo cambia la apariencia."
+   },
+   {
+    "t": "li",
+    "x": "Clasificación y seriación: agrupar por criterios y ordenar por relaciones."
+   },
+   {
+    "t": "li",
+    "x": "Reversibilidad: entender que una acción puede deshacerse."
+   },
+   {
+    "t": "li",
+    "x": "La lógica necesita apoyos concretos: materiales y situaciones reales."
    },
    {
     "t": "h2",
@@ -2585,6 +2753,12 @@
    {
     "t": "h1",
     "x": "25. La radio del aula"
+   },
+   {
+    "t": "img",
+    "src": "img/image41.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2644,10 +2818,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Organización del mensaje y distinción entre dato y opinión."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2658,6 +2828,12 @@
    {
     "t": "h1",
     "x": "26. Explica tu construcción"
+   },
+   {
+    "t": "img",
+    "src": "img/image42.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2717,10 +2893,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Precisión de instrucciones y cambios tras preguntas."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2731,6 +2903,12 @@
    {
     "t": "h1",
     "x": "27. Entrevista de saberes"
+   },
+   {
+    "t": "img",
+    "src": "img/image43.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2790,10 +2968,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Pertinencia de preguntas y fidelidad del resumen."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2804,6 +2978,12 @@
    {
     "t": "h1",
     "x": "28. La ruta con medidas"
+   },
+   {
+    "t": "img",
+    "src": "img/image44.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2863,10 +3043,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Orientación y ajustes corporales, no rendimiento atlético."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2877,6 +3053,12 @@
    {
     "t": "h1",
     "x": "29. Diseñadores de mosaicos"
+   },
+   {
+    "t": "img",
+    "src": "img/image45.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -2936,10 +3118,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Coordinación de manos, precisión funcional y apoyos útiles."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -2950,6 +3128,12 @@
    {
     "t": "h1",
     "x": "30. Ritmos en equipo"
+   },
+   {
+    "t": "img",
+    "src": "img/image46.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3009,10 +3193,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Secuenciación motora y ajuste al ritmo del equipo."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3023,6 +3203,12 @@
    {
     "t": "h1",
     "x": "31. El puente cooperativo"
+   },
+   {
+    "t": "img",
+    "src": "img/image47.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3082,10 +3268,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Acuerdos, escucha y cambios en el reparto de tareas."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3096,6 +3278,12 @@
    {
     "t": "h1",
     "x": "32. El consejo de las soluciones"
+   },
+   {
+    "t": "img",
+    "src": "img/image48.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3155,10 +3343,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Distinción entre necesidades y culpas; explicación del acuerdo."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3169,6 +3353,12 @@
    {
     "t": "h1",
     "x": "33. El mapa de nuestros apoyos"
+   },
+   {
+    "t": "img",
+    "src": "img/image49.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3228,10 +3418,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Propuestas de ayuda y respeto a la decisión del otro."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3242,6 +3428,12 @@
    {
     "t": "h1",
     "x": "34. Laboratorio de clasificaciones"
+   },
+   {
+    "t": "img",
+    "src": "img/image50.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3301,10 +3493,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Uso simultáneo de criterios y argumentos concretos."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3315,6 +3503,12 @@
    {
     "t": "h1",
     "x": "35. Lo mismo, de otra forma"
+   },
+   {
+    "t": "img",
+    "src": "img/image51.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3374,10 +3568,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Estrategias de comprobación y explicación del cambio espacial."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3388,6 +3578,12 @@
    {
     "t": "h1",
     "x": "36. Orden y pistas"
+   },
+   {
+    "t": "img",
+    "src": "img/image52.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3447,10 +3643,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Relaciones de comparación y razones para insertar una pieza."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Razonamiento con materiales concretos; acuerdos y experiencias accesibles. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3458,6 +3650,12 @@
   "num": "56",
   "seccion": "ETAPAS DE PIAGET",
   "bloques": [
+   {
+    "t": "img",
+    "src": "img/image53.jpg",
+    "w": 1800,
+    "h": 719
+   },
    {
     "t": "h1",
     "x": "Capítulo 4. Operaciones formales"
@@ -3475,6 +3673,26 @@
     "t": "campo",
     "k": "Papel del docente",
     "x": "Invitar a argumentar, anticipar consecuencias y revisar hipótesis. No asumir pensamiento abstracto solo por edad."
+   },
+   {
+    "t": "h2",
+    "x": "Rasgos clave de la etapa"
+   },
+   {
+    "t": "li",
+    "x": "Pensamiento hipotético-deductivo: formular y contrastar hipótesis."
+   },
+   {
+    "t": "li",
+    "x": "Razonamiento combinatorio: explorar todas las combinaciones posibles."
+   },
+   {
+    "t": "li",
+    "x": "Reflexión sobre las propias ideas y las de otros."
+   },
+   {
+    "t": "li",
+    "x": "La abstracción no es uniforme: depende del tema y de la experiencia."
    },
    {
     "t": "h2",
@@ -3503,6 +3721,12 @@
    {
     "t": "h1",
     "x": "37. Debate con posibilidades"
+   },
+   {
+    "t": "img",
+    "src": "img/image54.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3562,10 +3786,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Relación entre postura, razones y contraargumentos."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3576,6 +3796,12 @@
    {
     "t": "h1",
     "x": "38. Una idea, dos públicos"
+   },
+   {
+    "t": "img",
+    "src": "img/image55.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3635,10 +3861,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Cambio del lenguaje sin alterar la idea central."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3649,6 +3871,12 @@
    {
     "t": "h1",
     "x": "39. Consejo editorial"
+   },
+   {
+    "t": "img",
+    "src": "img/image56.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3708,10 +3936,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Identificación de límites sin presentar datos inventados como reales."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3722,6 +3946,12 @@
    {
     "t": "h1",
     "x": "40. Diseñamos un circuito accesible"
+   },
+   {
+    "t": "img",
+    "src": "img/image57.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3781,10 +4011,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Coordinación y cambios que amplían la participación."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3795,6 +4021,12 @@
    {
     "t": "h1",
     "x": "41. Secuencias que cambian"
+   },
+   {
+    "t": "img",
+    "src": "img/image58.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3854,10 +4086,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Planificación motora y cambio de secuencia, no velocidad."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3868,6 +4096,12 @@
    {
     "t": "h1",
     "x": "42. El prototipo que se maneja"
+   },
+   {
+    "t": "img",
+    "src": "img/image59.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -3927,10 +4161,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Coordinación bimanual y revisiones funcionales."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -3941,6 +4171,12 @@
    {
     "t": "h1",
     "x": "43. ¿Qué sería justo?"
+   },
+   {
+    "t": "img",
+    "src": "img/image60.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -4000,10 +4236,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Consideración de perspectivas y argumentos sobre inclusión."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -4014,6 +4246,12 @@
    {
     "t": "h1",
     "x": "44. Proyecto con acuerdos"
+   },
+   {
+    "t": "img",
+    "src": "img/image61.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -4073,10 +4311,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Cumplimiento y renegociación respetuosa de acuerdos."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -4087,6 +4321,12 @@
    {
     "t": "h1",
     "x": "45. El círculo de las decisiones"
+   },
+   {
+    "t": "img",
+    "src": "img/image62.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -4146,10 +4386,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Perspectiva de otros y razones para proteger privacidad."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -4160,6 +4396,12 @@
    {
     "t": "h1",
     "x": "46. Hipótesis para el rincón lector"
+   },
+   {
+    "t": "img",
+    "src": "img/image63.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -4219,10 +4461,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Hipótesis, registro anónimo, explicación y límites."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -4233,6 +4471,12 @@
    {
     "t": "h1",
     "x": "47. Puentes de papel, una variable"
+   },
+   {
+    "t": "img",
+    "src": "img/image64.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -4292,10 +4536,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Predicción, variable elegida, observaciones y explicación."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -4306,6 +4546,12 @@
    {
     "t": "h1",
     "x": "48. Todas las rutas posibles"
+   },
+   {
+    "t": "img",
+    "src": "img/image65.jpg",
+    "w": 1100,
+    "h": 733
    },
    {
     "t": "campo",
@@ -4365,10 +4611,6 @@
     "t": "campo",
     "k": "Evidencia para observar",
     "x": "Sistematicidad y justificación, no solo número final."
-   },
-   {
-    "t": "p",
-    "x": "Base de diseño: Hipótesis, argumentación y revisión; perspectiva de otros y acceso a la tarea. Referencias del capítulo. Propuesta no aplicada ni evaluada."
    }
   ]
  },
@@ -4559,14 +4801,6 @@
    },
    {
     "t": "p",
-    "x": "Guía de la asignatura. (s. f.). Crea tu cartilla pedagógica [presentación de Canva compartida por la estudiante]. Autoría no identificada en la vista consultada."
-   },
-   {
-    "t": "url",
-    "x": "https://www.canva.com/design/DAHYre_l5Bg/6hrYroK2YRqKveEeR0QUQQ/view"
-   },
-   {
-    "t": "p",
     "x": "Ministerio de Educación Nacional de Colombia [MEN]. (s. f.). Actividades rectoras de la primera infancia y de la educación inicial."
    },
    {
@@ -4634,6 +4868,10 @@
    {
     "t": "p",
     "x": "Consulta web: 22 de octubre de 2026. Las definiciones son paráfrasis y síntesis pedagógicas, no citas textuales. Las fuentes respaldan conceptos generales; no se les atribuye autoría ni validación de las 48 propuestas. Esquemas originales elaborados para esta cartilla."
+   },
+   {
+    "t": "p",
+    "x": "Piaget, J. (1962). Play, dreams and imitation in childhood. W. W. Norton."
    }
   ]
  }

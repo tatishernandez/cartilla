@@ -9,15 +9,15 @@ libro digital en el que se pasan las páginas: https://tatishernandez.github.io/
 
 ## Contenido
 
-Todo el texto viene de *Cartilla completa lista para montar* (.docx), sin
-cambios. Para regenerarlo:
+Todo el texto y las ilustraciones vienen de *Cartilla_Jugar_explorar_y_crecer_v3*
+(.docx), sin cambios. Para regenerarlo:
 
 ```bash
-npm run extraer -- ruta/al/Cartilla-completa-lista-para-montar.docx
+npm run extraer -- ruta/al/Cartilla_Jugar_explorar_y_crecer_v3.docx
 ```
 
-`scripts/extraer-docx.py` separa el Word por sus saltos de página y escribe
-`src/cartilla.json` y los 12 esquemas en `public/img/`.
+`scripts/extraer-docx.py` separa el Word en las 74 páginas del índice y escribe
+`src/cartilla.json` y las 65 ilustraciones en `public/img/`.
 
 ## Desarrollo
 
