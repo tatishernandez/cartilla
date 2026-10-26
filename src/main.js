@@ -117,9 +117,12 @@ async function ajustarLetra() {
     const papel = pag.querySelector('.papel');
     const caja = pag.querySelector('.contenido');
     let escala = 1;
-    // Se deja un 3 % de holgura: en pantallas pequeñas el redondeo de la
-    // letra puede sumar unos píxeles respecto al tamaño de referencia.
-    while (caja.scrollHeight > caja.clientHeight * 0.97 && escala > 0.6) {
+    // Alto real del contenido (la caja ocupa todo el espacio disponible, así
+    // que scrollHeight no sirve para medir holgura). Se deja un 3 % libre:
+    // en pantallas pequeñas el redondeo de la letra suma unos píxeles.
+    const alto = () => Math.max(...[...caja.children].map((c) => c.getBoundingClientRect().bottom))
+      - caja.getBoundingClientRect().top;
+    while (alto() > caja.clientHeight * 0.97 && escala > 0.6) {
       escala -= 0.02;
       papel.style.setProperty('--escala', escala);
     }
