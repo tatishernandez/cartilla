@@ -1,16 +1,13 @@
 #!/usr/bin/env python3
 """Convierte la cartilla en Word (.docx) en src/cartilla.json y public/img/.
 
-El texto se copia tal cual del documento; solo se clasifica cada párrafo
-(título, campo, paso, viñeta, imagen…) para que la web pueda maquetarlo.
-
-La v3 del Word no separa todas las páginas con saltos (por ejemplo, los 12
-conceptos van seguidos), así que una página nueva empieza en cada salto de
-página y también en los títulos que el índice cuenta como página propia.
-El resultado debe tener las 74 páginas del índice.
+El texto se copia tal cual del documento; solo se reparte en las partes de la
+bitácora (portada, «Antes de zarpar», la ruta, las 10 estaciones, la llegada y
+los créditos) para que la web pueda maquetarlas.
 
 Uso: python3 scripts/extraer-docx.py [ruta-al-docx]
 """
+import html
 import json
 import re
 import sys
@@ -19,160 +16,149 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCX = Path(sys.argv[1] if len(sys.argv) > 1 else
-            Path.home() / 'Downloads/Cartilla_Jugar_explorar_y_crecer_v3-0a7629a1.docx')
-TOTAL_PAGINAS = 74
-
-# Etiquetas de campo que el documento escribe como «Etiqueta. valor».
-CAMPOS = [
-    'Definición', 'Importancia pedagógica', 'Ejemplo en el aula', 'Ilustración original',
-    'Sustento', 'Edad de referencia', 'Papel del docente', 'Base pedagógica',
-    'Etapa', 'Edad aproximada', 'Dimensión principal', 'Objetivo pedagógico',
-    'Materiales', 'Recurso en video', 'Adaptaciones inclusivas', 'Evidencia para observar',
-    'Seguridad',
-]
-RE_CAMPO = re.compile(r'^(%s)[.:] (.*)$' % '|'.join(map(re.escape, CAMPOS)), re.S)
-DATOS_PORTADA = ['Integrantes', 'Asignatura', 'Docente', 'Institución', 'Año · Curso']
-RE_DATO = re.compile(r'^(%s)\. (.*)$' % '|'.join(map(re.escape, DATOS_PORTADA)))
-
-# Subtítulos dentro de una página.
-SUBTITULOS = {
-    'Cuatro etapas · Cuatro dimensiones · 48 experiencias', 'Recurso visual',
-    'Rasgos clave de la etapa', 'Doce experiencias para participar',
-    'Desarrollo paso a paso', 'Ejemplo ficticio, no resultado real',
-}
-# Títulos que empiezan página aunque el Word no tenga salto antes.
-INICIOS_EXTRA = {'Cómo usar la cartilla', 'Retos para quien lee', 'Bibliografía y fuentes (continuación)'}
+            Path.home() / 'Downloads/Cartilla_Familias_Extraordinarias_ilustrada_10estaciones.docx')
+TOTAL_ESTACIONES = 10
 
 
-def seccion(num, titulo):
-    """Rótulo de la cabecera de cada página (las secciones del índice)."""
-    if num == 1:
-        return 'PORTADA'
-    if num == 2:
-        return 'NAVEGACIÓN'
-    if num in (3, 4):
-        return 'INICIO'
-    if 5 <= num <= 16:
-        return 'CONCEPTOS FUNDAMENTALES'
-    if titulo.startswith('Capítulo'):
-        return 'ETAPAS DE PIAGET'
-    if re.match(r'^\d\d\. ', titulo):
-        return 'FICHA PEDAGÓGICA'
-    return {69: 'INTERACCIÓN', 70: 'ACOMPAÑAMIENTO', 71: 'HERRAMIENTA PARA EL DOCENTE',
-            72: 'REFLEXIÓN'}.get(num, 'REFERENCIAS')
+def leer(z):
+    """Párrafos del documento (también los de las tablas), en orden.
 
-
-def leer_parrafos(z):
-    """Lista de párrafos: (texto, estilo, imágenes, hay_salto_antes)."""
+    Cada párrafo es (texto, imágenes); en las etiquetas en negrita
+    («Propósito:  texto») se separa la etiqueta del valor con «|».
+    """
     doc = z.read('word/document.xml').decode()
     rels = dict(re.findall(r'Id="(rId\d+)"[^>]*Target="([^"]+)"',
                            z.read('word/_rels/document.xml.rels').decode()))
-    cuerpo = doc[doc.find('<w:body>'):]
-    salida, salto = [], False
-    for blk in re.findall(r'<w:p[ >].*?</w:p>', cuerpo, re.S):
-        if 'w:type="page"' in blk or 'pageBreakBefore' in blk:
-            salto = True
-        t = ''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', blk)).strip()
-        estilo = (re.findall(r'<w:pStyle w:val="([^"]+)"', blk) or [''])[0]
-        imgs = [rels[r] for r in re.findall(r'r:embed="(rId\d+)"', blk)]
-        if t or imgs:
-            salida.append((t, estilo, imgs, salto))
-            salto = False
+    salida = []
+    for p in re.findall(r'<w:p[ >].*?</w:p>', doc[doc.find('<w:body>'):], re.S):
+        trozos = []
+        for r in re.findall(r'<w:r[ >].*?</w:r>', p, re.S):
+            t = html.unescape(''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', r)))
+            if t:
+                trozos.append((t, '<w:b/>' in r))
+        # «Etiqueta:  » en negrita seguida del valor normal.
+        if len(trozos) >= 2 and trozos[0][1] and trozos[0][0].rstrip().endswith(':'):
+            texto = trozos[0][0].strip() + '|' + ''.join(t for t, _ in trozos[1:]).strip()
+        else:
+            texto = ''.join(t for t, _ in trozos).strip()
+        imgs = [rels[r] for r in re.findall(r'r:embed="(rId\d+)"', p)]
+        # Un párrafo con imagen y texto se separa en dos: primero la imagen.
+        if imgs:
+            salida.append(('', imgs))
+        if texto:
+            salida.append((texto, []))
     return salida
 
 
-def es_inicio(i, parrafos):
-    t, _, _, salto = parrafos[i]
-    siguiente = next((p[0] for p in parrafos[i + 1:] if p[0]), '')
-    return bool(t) and (salto or t in INICIOS_EXTRA or siguiente.startswith('Definición. '))
+class Lector:
+    def __init__(self, parrafos):
+        self.p, self.i = parrafos, 0
+
+    def texto(self):
+        """Siguiente párrafo con texto (las imágenes sueltas se guardan aparte)."""
+        while not self.p[self.i][0]:
+            self.i += 1
+        self.i += 1
+        return self.p[self.i - 1][0]
+
+    def imagen(self):
+        while not self.p[self.i][1]:
+            self.i += 1
+        self.i += 1
+        return self.p[self.i - 1][1][0]
+
+    def esperar(self, texto):
+        t = self.texto()
+        if t != texto:
+            sys.exit(f'Se esperaba «{texto}» y apareció «{t}»')
+
+    def campo(self, etiqueta):
+        k, _, v = self.texto().partition('|')
+        if k != etiqueta:
+            sys.exit(f'Se esperaba el campo «{etiqueta}» y apareció «{k}»')
+        return v
+
+    def hasta(self, fin):
+        """Párrafos hasta (sin incluir) el que empieza por «fin». Las
+        imágenes que haya por el camino quedan en self.vistas."""
+        salida, self.vistas = [], []
+        while not self.p[self.i][0].startswith(fin):
+            if self.p[self.i][0]:
+                salida.append(self.p[self.i][0])
+            self.vistas += self.p[self.i][1]
+            self.i += 1
+        return salida
 
 
-def paginar(parrafos):
-    """Agrupa los párrafos en páginas. En las portadas de capítulo el salto
-    va antes de la ilustración, así que esa imagen abre la página."""
-    paginas, actual = [], []
-    for i, p in enumerate(parrafos):
-        imagen_con_salto = p[3] and not p[0]
-        if actual and (imagen_con_salto or es_inicio(i, parrafos)):
-            paginas.append(actual)
-            actual = []
-        actual.append(p)
-    paginas.append(actual)
-    return paginas
+def extraer(parrafos):
+    L = Lector(parrafos)
+    portada = {'sobretitulo': L.texto(), 'img': L.imagen(), 'titulo': L.texto(),
+               'subtitulo': L.texto(), 'lema': [L.texto().strip("'"), L.texto().strip("'")],
+               'proyecto': L.texto(), 'enfasis': L.texto(), 'autoras': L.texto(),
+               'programa': L.texto(), 'institucion': L.texto()}
 
+    zarpar = {'titulo': L.texto().lstrip('✈ '), 'subtitulo': L.texto()}
+    zarpar['ficha'] = {'titulo': f'{L.texto()} {L.texto()}'.capitalize(), 'anio': L.texto(),
+                       'datos': [L.texto().rstrip().split('|') for _ in range(5)]}
+    zarpar['ficha']['datos'] = [[k.rstrip(':'), v] for k, v in zarpar['ficha']['datos']]
+    titulo_mision = L.texto().rstrip(':').strip()
+    zarpar['mision'] = {'titulo': titulo_mision, 'parrafos': L.hasta('¿Cómo recorrer')}
+    zarpar['recorrer'] = {'titulo': L.texto(), 'texto': L.texto()}
 
-def clasificar(num, parrafos):
-    bloques, titulo = [], None
-    for t, estilo, imgs, _ in parrafos:
-        for src in imgs:
-            bloques.append({'t': 'img', 'src': src})
-        if not t:
-            continue
-        if titulo is None:
-            titulo = t
-            bloques.append({'t': 'titulo' if num == 1 else 'h1', 'x': t})
-        elif t in SUBTITULOS or (num == 69 and re.match(r'^\d\. ', t)):
-            bloques.append({'t': 'h2', 'x': t})
-        elif estilo.startswith('List'):
-            bloques.append({'t': 'li', 'x': t})
-        elif num == 1 and RE_DATO.match(t):
-            k, v = RE_DATO.match(t).groups()
-            bloques.append({'t': 'dato', 'k': k, 'x': v.split(' · ') if k == 'Integrantes' else v})
-        elif re.match(r'^\d\. ', t):
-            bloques.append({'t': 'paso', 'n': t[0], 'x': t[3:]})
-        elif re.match(r'^https?://', t):
-            bloques.append({'t': 'url', 'x': t})
-        elif t.endswith('__________'):
-            bloques.append({'t': 'linea', 'x': t.rstrip('_').rstrip()})
-        elif RE_CAMPO.match(t):
-            k, v = RE_CAMPO.match(t).groups()
-            bloques.append({'t': 'campo', 'k': k, 'x': v})
-        else:
-            bloques.append({'t': 'p', 'x': t})
-    return titulo, bloques
+    ruta = {'titulo': L.texto(), 'subtitulo': L.texto(), 'img': L.imagen(), 'texto': L.texto()}
 
+    estaciones, icono_materiales, icono_foto = [], None, None
+    for n in range(1, TOTAL_ESTACIONES + 1):
+        L.esperar(str(n))
+        L.esperar(f'ESTACIÓN {n}')
+        e = {'n': n, 'titulo': L.texto(), 'icono': L.imagen(), 'tema': L.texto(),
+             'proposito': L.campo('Propósito:'), 'aventura': L.campo('La aventura:'),
+             'etiquetas': [t.strip() for t in L.texto().split('·')]}
+        icono_materiales = L.imagen()
+        L.esperar('MATERIALES')
+        e['materiales'] = [m.lstrip('• ') for m in L.hasta('ESPACIO PARA TU FOTO')]
+        icono_foto = L.vistas[0]
+        e['foto'] = {'titulo': L.texto().capitalize(), 'texto': L.texto()}
+        estaciones.append(e)
 
-def medir(datos):
-    """Ancho y alto de un JPEG o PNG, leídos de su cabecera."""
-    if datos[:8] == b'\x89PNG\r\n\x1a\n':
-        return int.from_bytes(datos[16:20], 'big'), int.from_bytes(datos[20:24], 'big')
-    i = 2
-    while i < len(datos):
-        marca, largo = datos[i + 1], int.from_bytes(datos[i + 2:i + 4], 'big')
-        if 0xC0 <= marca <= 0xCF and marca not in (0xC4, 0xC8, 0xCC):
-            return int.from_bytes(datos[i + 7:i + 9], 'big'), int.from_bytes(datos[i + 5:i + 7], 'big')
-        i += 2 + largo
-    raise ValueError('imagen sin tamaño')
+    llegada = {'titulo': L.texto(), 'subtitulo': L.texto()}
+    cuerpo = L.hasta('CRÉDITOS')
+    llegada['parrafos'], llegada['cita'] = cuerpo[:-1], cuerpo[-1].strip("'")
+    L.esperar('CRÉDITOS')
+    creditos = {'titulo': 'Créditos', 'datos': []}
+    while L.i < len(L.p):
+        t = L.texto()
+        k, _, v = t.replace(': ', '|', 1).partition('|') if re.match(r'^[^:]{1,20}: ', t) else ('', '', t)
+        creditos['datos'].append([k.rstrip(':'), v.strip()])
+
+    return {'portada': portada, 'zarpar': zarpar, 'ruta': ruta, 'estaciones': estaciones,
+            'iconos': {'materiales': icono_materiales, 'foto': icono_foto},
+            'llegada': llegada, 'creditos': creditos}
 
 
 def main():
     z = zipfile.ZipFile(DOCX)
-    paginas = paginar(leer_parrafos(z))
-    if len(paginas) != TOTAL_PAGINAS:
-        sys.exit(f'Se esperaban {TOTAL_PAGINAS} páginas y salieron {len(paginas)}')
+    datos = extraer(leer(z))
 
     destino = RAIZ / 'public/img'
-    for viejo in destino.glob('image*'):
-        viejo.unlink()
     destino.mkdir(parents=True, exist_ok=True)
+    for viejo in destino.glob('*'):
+        viejo.unlink()
 
-    salida, tamanos = [], {}
-    for n, parrafos in enumerate(paginas, start=1):
-        titulo, bloques = clasificar(n, parrafos)
-        for b in bloques:
-            if b['t'] == 'img':
-                nombre = Path(b['src']).name
-                ruta = destino / nombre
-                if nombre not in tamanos:
-                    datos = z.read('word/' + b['src'])
-                    ruta.write_bytes(datos)
-                    tamanos[nombre] = medir(datos)
-                b['src'] = 'img/' + nombre
-                b['w'], b['h'] = tamanos[nombre]
-        salida.append({'num': f'{n:02d}', 'seccion': seccion(n, titulo), 'bloques': bloques})
+    def copiar(src, nombre):
+        ext = Path(src).suffix
+        (destino / (nombre + ext)).write_bytes(z.read('word/' + src))
+        return f'img/{nombre}{ext}'
 
-    (RAIZ / 'src/cartilla.json').write_text(json.dumps(salida, ensure_ascii=False, indent=1) + '\n')
-    print(f'{len(salida)} páginas → src/cartilla.json')
+    datos['portada']['img'] = copiar(datos['portada']['img'], 'portada')
+    datos['ruta']['img'] = copiar(datos['ruta']['img'], 'ruta')
+    for e in datos['estaciones']:
+        e['icono'] = copiar(e['icono'], f'estacion-{e["n"]:02d}')
+    for k, src in datos['iconos'].items():
+        datos['iconos'][k] = copiar(src, k)
+
+    (RAIZ / 'src/cartilla.json').write_text(json.dumps(datos, ensure_ascii=False, indent=1) + '\n')
+    print(f'{len(datos["estaciones"])} estaciones → src/cartilla.json')
 
 
 if __name__ == '__main__':
