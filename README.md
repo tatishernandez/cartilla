@@ -22,6 +22,18 @@ npm run extraer -- ruta/al/Cartilla_Familias_Extraordinarias_ilustrada_10estacio
 ruta, las 10 estaciones, la llegada y los créditos, y escribe `src/cartilla.json`
 y las ilustraciones en `public/img/`.
 
+Las fotos de las actividades (estaciones 1, 3 y 10) vienen de la versión del
+Word con fotos (*…_10estaciones_fotos2.docx*). Se agregan después, con:
+
+```bash
+python3 scripts/agregar-fotos.py ruta/al/Cartilla_..._fotos2.docx
+```
+
+El script (necesita Pillow) recorta los marcos que dejó el Word, guarda las
+fotos en `public/img/fotos/` y toma de ese Word el nombre corregido de las
+autoras. La foto principal ocupa el «Espacio para tu foto» de la estación y las
+demás van en una página de galería justo después.
+
 ## Desarrollo
 
 ```bash

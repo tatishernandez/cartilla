@@ -21,7 +21,9 @@ const PARADAS = [
 ];
 
 const RUTA = 3; // número de página de «La ruta del viaje»
-const paginaDe = (n) => RUTA + n; // la estación n va justo después de la ruta
+// Las estaciones van después de la ruta; las que tienen fotos llevan además
+// una página de galería, que corre las siguientes.
+const paginaDe = (n) => RUTA + n + estaciones.filter((e) => e.n < n && e.fotos?.galeria.length).length;
 
 const paginas = [];
 const agregar = (tipo, html, opciones = {}) => paginas.push({ tipo, html, ...opciones });
@@ -97,11 +99,32 @@ for (const e of estaciones) {
         <h3 class="rotulo">${img(iconos.materiales, 'mini')}Materiales</h3>
         <ul>${e.materiales.map((m) => `<li>${comillas(m)}</li>`).join('')}</ul>
       </section>
+      ${e.fotos ? `
+      <figure class="foto con-foto">
+        ${img(e.fotos.principal.src, '', `Foto de la estación ${e.n}: ${e.titulo}`)}
+        <figcaption>${esc(e.fotos.titulo)}</figcaption>
+      </figure>` : `
       <figure class="foto">
         ${img(iconos.foto, 'mini')}
         <figcaption><b>${esc(e.foto.titulo)}</b>${esc(e.foto.texto)}</figcaption>
-      </figure>
+      </figure>`}
     </div>`, { seccion: `Estación ${e.n} de ${estaciones.length}`, clase: `c-${color(e.n)}` });
+
+  // Galería con las demás fotos de la actividad, en la página siguiente.
+  if (e.fotos?.galeria.length) {
+    const fotos = e.fotos.galeria;
+    const cols = fotos.length <= 4 ? 2 : 3;
+    // La primera foto se agranda para que la cuadrícula quede completa.
+    const sobra = fotos.length % cols;
+    const span = sobra ? cols - sobra + 1 : 1;
+    agregar('galeria', `
+      <p class="est-num">Estación ${dos(e.n)} · Galería</p>
+      <h2 class="titulo">${esc(e.fotos.titulo)}</h2>
+      <div class="cuadricula" style="--cols:${cols};--filas:${Math.ceil((fotos.length + span - 1) / cols)}">
+        ${fotos.map((f, k) => `<figure ${k === 0 && span > 1 ? `style="grid-column: span ${span}"` : ''}>
+          ${img(f.src, '', `Foto ${k + 2} de la estación ${e.n}: ${e.titulo}`)}</figure>`).join('')}
+      </div>`, { seccion: `Estación ${e.n} · Galería`, clase: `c-${color(e.n)}` });
+  }
 }
 
 agregar('llegada', `
@@ -142,7 +165,8 @@ async function ajustarLetra() {
   // Las imágenes deben estar cargadas para conocer su alto.
   await Promise.all([...libro.querySelectorAll('img')].map((im) => im.decode().catch(() => {})));
   libro.classList.add('midiendo');
-  for (const pag of libro.querySelectorAll('.pagina')) {
+  // Las galerías no se miden: su cuadrícula ocupa justo el espacio libre.
+  for (const pag of libro.querySelectorAll('.pagina:not(.galeria)')) {
     // La escala va en .papel: StPageFlip reescribe el style de .pagina.
     const papel = pag.querySelector('.papel');
     const caja = pag.querySelector('.contenido');

@@ -10,7 +10,7 @@
   ],
   "proyecto": "Una mirada a la inclusión educativa desde las aulas colombianas y españolas",
   "enfasis": "Familia, escuela y comunidad · Educación infantil",
-  "autoras": "Tatiana González & Yenny Cecilia Ramos Trochez",
+  "autoras": "Tatiana Hernandez González & Yenny Cecilia Ramos Trochez",
   "programa": "Licenciatura en Educación Infantil · Práctica Pedagógica",
   "institucion": "Universidad INCCA de Colombia · 2026"
  },
@@ -84,6 +84,71 @@
    "foto": {
     "titulo": "Espacio para tu foto",
     "texto": "Pega aquí una foto de la actividad"
+   },
+   "fotos": {
+    "titulo": "Así vivimos la maleta viajera",
+    "principal": {
+     "src": "img/fotos/est01-principal.jpg",
+     "w": 434,
+     "h": 565
+    },
+    "galeria": [
+     {
+      "src": "img/fotos/est01-01.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-02.jpg",
+      "w": 452,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-03.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-04.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-05.jpg",
+      "w": 452,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-06.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-07.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-08.jpg",
+      "w": 450,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est01-09.jpg",
+      "w": 451,
+      "h": 447
+     },
+     {
+      "src": "img/fotos/est01-10.jpg",
+      "w": 451,
+      "h": 450
+     },
+     {
+      "src": "img/fotos/est01-11.jpg",
+      "w": 446,
+      "h": 442
+     }
+    ]
    }
   },
   {
@@ -132,6 +197,31 @@
    "foto": {
     "titulo": "Espacio para tu foto",
     "texto": "Pega aquí una foto de la actividad"
+   },
+   "fotos": {
+    "titulo": "Así vivimos la maleta que no se ve",
+    "principal": {
+     "src": "img/fotos/est03-principal.jpg",
+     "w": 435,
+     "h": 579
+    },
+    "galeria": [
+     {
+      "src": "img/fotos/est03-01.jpg",
+      "w": 451,
+      "h": 446
+     },
+     {
+      "src": "img/fotos/est03-02.jpg",
+      "w": 452,
+      "h": 443
+     },
+     {
+      "src": "img/fotos/est03-03.jpg",
+      "w": 451,
+      "h": 439
+     }
+    ]
    }
   },
   {
@@ -300,6 +390,56 @@
    "foto": {
     "titulo": "Espacio para tu foto",
     "texto": "Pega aquí una foto de la actividad"
+   },
+   "fotos": {
+    "titulo": "Así vivimos el espejo de la diversidad",
+    "principal": {
+     "src": "img/fotos/est10-principal.jpg",
+     "w": 430,
+     "h": 582
+    },
+    "galeria": [
+     {
+      "src": "img/fotos/est10-01.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est10-02.jpg",
+      "w": 452,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est10-03.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est10-04.jpg",
+      "w": 451,
+      "h": 445
+     },
+     {
+      "src": "img/fotos/est10-05.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est10-06.jpg",
+      "w": 452,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est10-07.jpg",
+      "w": 451,
+      "h": 451
+     },
+     {
+      "src": "img/fotos/est10-08.jpg",
+      "w": 452,
+      "h": 451
+     }
+    ]
    }
   }
  ],
@@ -322,7 +462,7 @@
   "datos": [
    [
     "Elaborado por",
-    "Tatiana González & Yenny Cecilia Ramos Trochez"
+    "Tatiana Hernandez González & Yenny Cecilia Ramos Trochez"
    ],
    [
     "",
