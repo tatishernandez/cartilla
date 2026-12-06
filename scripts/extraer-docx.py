@@ -39,6 +39,7 @@ ARREGLOS = {
     ' [Añadir una experiencia personal o de práctica].': '',
     # Nombre completo de una de las integrantes.
     'Integrantes: Tatiana Hernández González': 'Integrantes: Ghensy Tatiana Hernández González',
+    'Docente: [nombre de la profe]': 'Docente: Karen Valentina López Linares',
 }
 
 
