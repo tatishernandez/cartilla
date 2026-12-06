@@ -37,6 +37,8 @@ ARREGLOS = {
     # se publica la base, sin las indicaciones.
     '[Escribir con voz propia, 5 a 8 líneas]. Sugerencia de base: c': 'C',
     ' [Añadir una experiencia personal o de práctica].': '',
+    # Nombre completo de una de las integrantes.
+    'Integrantes: Tatiana Hernández González': 'Integrantes: Ghensy Tatiana Hernández González',
 }
 
 
