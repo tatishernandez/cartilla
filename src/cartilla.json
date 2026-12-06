@@ -1,481 +1,232 @@
 {
  "portada": {
-  "sobretitulo": "CARTILLA PEDAGÓGICA",
-  "img": "img/portada.png",
-  "titulo": "Familias Extraordinarias",
-  "subtitulo": "Bitácora de un viaje hacia la inclusión",
-  "lema": [
-   "Un viaje donde cada historia suma,",
-   "y todos tenemos un lugar."
+  "titulo": "Infancias, transformaciones y desafíos del futuro",
+  "subtitulo": "Infancia y tecnologías digitales: ¿cómo protegemos y acompañamos a niñas y niños en un mundo de pantallas?",
+  "programa": [
+   "Licenciatura en Educación Infantil.",
+   "Universidad INCCA de Colombia.",
+   "Curso 3C.",
+   "Tercer corte, diciembre de 2026."
   ],
-  "proyecto": "Una mirada a la inclusión educativa desde las aulas colombianas y españolas",
-  "enfasis": "Familia, escuela y comunidad · Educación infantil",
-  "autoras": "Tatiana Hernandez González & Yenny Cecilia Ramos Trochez",
-  "programa": "Licenciatura en Educación Infantil · Práctica Pedagógica",
-  "institucion": "Universidad INCCA de Colombia · 2026"
+  "integrantes": [
+   "Tatiana Hernández González",
+   "Yenny Cecilia Ramos Trochez"
+  ],
+  "docente": null
  },
- "zarpar": {
-  "titulo": "Antes de zarpar…",
-  "subtitulo": "Quiénes somos y por qué nace esta cartilla",
-  "ficha": {
-   "titulo": "Ficha de vuelo",
-   "anio": "2026",
-   "datos": [
-    [
-     "Carrera",
-     "Licenciatura en Educación Infantil"
-    ],
-    [
-     "Contexto",
-     "Práctica pedagógica en comunidad, Guamo (Tolima, Colombia) y Madrid (España)"
-    ],
-    [
-     "Viajeros",
-     "Niños y niñas de educación infantil, sus familias y la comunidad"
-    ],
-    [
-     "Énfasis",
-     "Familia, escuela y comunidad"
-    ],
-    [
-     "Ruta",
-     "10 estaciones de juego, cuentos, arte y conversación"
-    ]
-   ]
-  },
-  "mision": {
-   "titulo": "Nuestra misión",
-   "parrafos": [
-    "Esta cartilla recoge el viaje de diez sesiones vividas con niños, niñas y familias para sembrar inclusión desde el aula. Cada estación invita a mirar la diversidad cultural, familiar, social y personal no como una barrera, sino como la riqueza que nos hace comunidad.",
-    "Creemos que cuando la familia, la escuela y la comunidad caminan juntas, ningún niño queda por fuera del viaje."
-   ]
-  },
-  "recorrer": {
-   "titulo": "¿Cómo recorrer esta cartilla?",
-   "texto": "Sigue la ruta numerada: cada estación trae su propósito y una aventura para vivir en familia. Puedes leerla de principio a fin, como toda bitácora de viaje, o saltar a la estación que tu grupo necesite hoy."
-  }
- },
- "ruta": {
-  "titulo": "La ruta del viaje",
-  "subtitulo": "Diez estaciones, un mismo destino: un aula donde todos cabemos.",
-  "img": "img/ruta.png",
-  "texto": "Cada número del mapa es una estación de la bitácora. En las páginas siguientes encontrarás qué se vive en cada parada: su propósito y la aventura que la hace inolvidable."
- },
- "estaciones": [
-  {
-   "n": 1,
-   "titulo": "La maleta viajera",
-   "icono": "img/estacion-01.png",
-   "tema": "Diversidad cultural, migración infantil e identidad en el aula",
-   "proposito": "Reconocer las experiencias culturales y migratorias de las familias a través de una actividad narrativa y colaborativa, para fortalecer la inclusión, la participación y el bienestar emocional de los niños migrantes en el aula.",
-   "aventura": "Una maleta viajera pasa de mano en mano al ritmo de la música: cuando la música se detiene, la familia que la tiene comparte una palabra de su cultura, su país o su región. Después, el cuento 'El gran viaje de las familias extraordinarias' abre la conversación sobre lo que llevamos con nosotros cuando viajamos, y el grupo cierra creando un mural con lo que hace única a cada familia.",
-   "etiquetas": [
-    "Cuento",
-    "Música",
-    "Mural"
-   ],
-   "materiales": [
-    "Una maleta",
-    "Equipo o celular con música",
-    "Cuento 'El gran viaje de las familias extraordinarias'",
-    "Papel Kraft para el mural",
-    "Colores, marcadores y cinta adhesiva"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   },
-   "fotos": {
-    "titulo": "Así vivimos la maleta viajera",
-    "principal": {
-     "src": "img/fotos/est01-principal.jpg",
-     "w": 434,
-     "h": 565
-    },
-    "galeria": [
-     {
-      "src": "img/fotos/est01-01.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-02.jpg",
-      "w": 452,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-03.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-04.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-05.jpg",
-      "w": 452,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-06.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-07.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-08.jpg",
-      "w": 450,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est01-09.jpg",
-      "w": 451,
-      "h": 447
-     },
-     {
-      "src": "img/fotos/est01-10.jpg",
-      "w": 451,
-      "h": 450
-     },
-     {
-      "src": "img/fotos/est01-11.jpg",
-      "w": 446,
-      "h": 442
-     }
-    ]
-   }
-  },
+ "paginas": [
   {
    "n": 2,
-   "titulo": "Todos aprendemos, todos contamos",
-   "icono": "img/estacion-02.png",
-   "tema": "Familia, escuela y comunidad como agentes de transformación",
-   "proposito": "Promover en las familias, la escuela y la comunidad una comprensión reflexiva sobre la importancia de la inclusión educativa, fortaleciendo actitudes de respeto, empatía, participación y corresponsabilidad.",
-   "aventura": "Entre tarjetas de colores y una dinámica de nombres que pone a todos a moverse, las familias conversan sobre las grandes preguntas: ¿qué es la inclusión?, ¿todos los niños aprenden igual?, ¿qué papel jugamos cada uno? Al final, cada persona escoge una tarjeta-compromiso con una acción concreta para construir una educación inclusiva.",
-   "etiquetas": [
-    "Diálogo",
-    "Juego",
-    "Compromisos"
+   "seccion": "La problemática en la historia",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La infancia no siempre se entendió como hoy. Según Ariès (1987), el sentimiento moderno de infancia, es decir, la idea de que niñas y niños son una etapa con necesidades propias que merece cuidado y educación, se fue construyendo con los siglos. Por eso decimos que la infancia es una construcción histórica, social y cultural. En Colombia, esa idea quedó escrita en la Constitución de 1991, que declara los derechos de los niños como fundamentales y prevalentes sobre los de los demás (Constitución Política de Colombia, 1991, art. 44)."
+    },
+    {
+     "tipo": "lista",
+     "titulo": "Las tecnologías han ido cambiando esa construcción en Colombia:",
+     "items": [
+      {
+       "rotulo": "1954",
+       "texto": "el 13 de junio se hace la primera emisión de televisión en Colombia, un servicio del Estado que con los años entra a los hogares y se vuelve una forma de entretenimiento infantil (Radio Televisión Nacional de Colombia [RTVC], 2012)."
+      },
+      {
+       "rotulo": "1991",
+       "texto": "la nueva Constitución reconoce los derechos fundamentales de los niños (art. 44) y la Ley 12 de 1991 aprueba la Convención sobre los Derechos del Niño, que reconoce a niñas y niños como sujetos de derechos (Congreso de la República de Colombia, 1991)."
+      },
+      {
+       "rotulo": "2012 y 2013",
+       "texto": "con internet y los celulares cada vez más presentes en la vida cotidiana, la Ley 1581 de 2012 y el Decreto 1377 de 2013 fijan reglas para proteger los datos personales y, de forma especial, los de niñas, niños y adolescentes (Congreso de la República de Colombia, 2012; Presidencia de la República de Colombia, 2013)."
+      },
+      {
+       "rotulo": "2021",
+       "texto": "el Comité de los Derechos del Niño aprueba la Observación general núm. 25, que confirma que los derechos de la infancia también se aplican en el entorno digital (Comité de los Derechos del Niño, 2021). La Ley 2489 de 2025 la toma como referencia (Congreso de la República de Colombia, 2025, art. 4)."
+      },
+      {
+       "rotulo": "2025",
+       "texto": "el Congreso de Colombia sanciona la Ley 2489, que establece disposiciones para entornos digitales sanos y seguros para niños, niñas y adolescentes (Congreso de la República de Colombia, 2025). Ese mismo año el Concejo de Bogotá aprueba el Acuerdo 982 sobre el uso adecuado de pantallas en la primera infancia (Concejo de Bogotá, D. C., 2025)."
+      }
+     ]
+    },
+    {
+     "tipo": "bloque",
+     "rotulo": "Reflexión crítica",
+     "texto": "la pantalla no es buena ni mala por sí sola. Lo que cambió es cuánto tiempo pasan niñas y niños frente a ella, a qué edad empiezan y quién los acompaña. En Colombia pasamos de la televisión familiar de los años cincuenta a pantallas personales, constantes y muchas veces sin mediación adulta, en un país donde además no todas las familias tienen el mismo acceso ni la misma preparación para acompañar."
+    }
    ],
-   "materiales": [
-    "Tarjetas de colores",
-    "Tarjetas con las preguntas",
-    "Tarjetas-compromiso",
-    "Marcadores y papelógrafo",
-    "Cinta adhesiva"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
+   "titulo": "De la infancia sin pantallas a la infancia conectada"
   },
   {
    "n": 3,
-   "titulo": "La maleta que no se ve",
-   "icono": "img/estacion-03.png",
-   "tema": "Narrativas familiares, migración y acompañamiento emocional",
-   "proposito": "Fortalecer la comprensión de los padres sobre la diversidad cultural y las experiencias migratorias de sus hijos, mediante una actividad reflexiva y colaborativa que promueva prácticas familiares de inclusión y bienestar emocional.",
-   "aventura": "Frente a una maleta vacía, los padres nombran las 'cargas invisibles' que se llevan cuando se migra: miedos, ilusiones, recuerdos, y las depositan dentro. Luego dibujan el mapa emocional de su familia: de dónde vienen, dónde están y qué estrategias usan para apoyar a sus hijos. Cada uno se lleva un compromiso familiar para la inclusión.",
-   "etiquetas": [
-    "Reflexión",
-    "Mapa emocional",
-    "Compromiso"
-   ],
-   "materiales": [
-    "Una maleta vacía",
-    "Tarjetas o papeles para las 'cargas invisibles'",
-    "Hojas para el mapa emocional",
-    "Colores y marcadores",
-    "Tarjetas de compromiso familiar"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   },
-   "fotos": {
-    "titulo": "Así vivimos la maleta que no se ve",
-    "principal": {
-     "src": "img/fotos/est03-principal.jpg",
-     "w": 435,
-     "h": 579
+   "seccion": "Un caso actual: la Ley 2489 de 2025, entornos digitales sanos y seguros en Colombia",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El 17 de julio de 2025 se sancionó en Colombia la Ley 2489, \"por medio de la cual se establecen disposiciones para el desarrollo de entornos digitales sanos y seguros para los niños, niñas y adolescentes del país\". Fue publicada en el Diario Oficial 53.185 del 18 de julio de 2025 (Congreso de la República de Colombia, 2025)."
     },
-    "galeria": [
-     {
-      "src": "img/fotos/est03-01.jpg",
-      "w": 451,
-      "h": 446
-     },
-     {
-      "src": "img/fotos/est03-02.jpg",
-      "w": 452,
-      "h": 443
-     },
-     {
-      "src": "img/fotos/est03-03.jpg",
-      "w": 451,
-      "h": 439
-     }
-    ]
-   }
+    {
+     "tipo": "lista",
+     "titulo": "Lo que establece la ley:",
+     "items": [
+      {
+       "rotulo": "Objeto (art. 1)",
+       "texto": "una política pública que articule al Gobierno, las familias, las empresas, las organizaciones sin ánimo de lucro y la sociedad para prevenir riesgos en línea, promover hábitos saludables con la tecnología y garantizar los derechos de niñas, niños y adolescentes."
+      },
+      {
+       "rotulo": "Principios (art. 3)",
+       "texto": "corresponsabilidad entre familia, sociedad, empresas y Estado; interés superior de niñas, niños y adolescentes, con base en el artículo 44 de la Constitución y el artículo 8 del Código de Infancia y Adolescencia; y proporcionalidad de las medidas."
+      },
+      {
+       "rotulo": "Información a las familias (art. 4)",
+       "texto": "el Gobierno debe informar sobre los efectos del uso de dispositivos digitales, sobre todo en los primeros años de vida, cuando las interacciones sociales son fundamentales para el desarrollo, y orientar a padres, cuidadores y educadores."
+      },
+      {
+       "rotulo": "Escuela (arts. 6 y 7, parágrafo 2)",
+       "texto": "el Ministerio de Educación y el MinTIC definirán lineamientos para que las instituciones educativas incluyan en sus currículos la ciudadanía digital y la privacidad en línea, y las instituciones deberán hacer talleres para padres de familia sobre riesgos y beneficios de la tecnología."
+      },
+      {
+       "rotulo": "Seguimiento (arts. 7, 12, 13 y 14)",
+       "texto": "se crea un Comité Nacional de Tecnología, Niñez y Adolescencia, un repositorio de recursos abiertos y un sistema de monitoreo; el Gobierno debía reglamentar la ley en seis meses."
+      }
+     ]
+    },
+    {
+     "tipo": "bloque",
+     "rotulo": "Protección de datos",
+     "texto": "la ley pide a la industria del software proteger la privacidad y la identidad de los niños en entornos digitales (art. 9) y exige que el sistema de monitoreo respete la protección de datos personales de los menores de 18 años (art. 13). Además, en Colombia el tratamiento de datos de niñas, niños y adolescentes está prohibido, salvo datos de naturaleza pública, y solo se permite si responde a su interés superior, respeta sus derechos fundamentales y cuenta con la autorización del representante legal, después de escuchar la opinión del menor según su madurez (Presidencia de la República de Colombia, 2013, art. 12; Congreso de la República de Colombia, 2012). Para la escuela esto significa pedir autorización a las familias antes de publicar fotos, videos o datos de los niños."
+    },
+    {
+     "tipo": "bloque",
+     "rotulo": "Mirada crítica",
+     "texto": "la ley orienta y articula, pero usa verbos como promover, articular e informar y no fija sanciones propias ni límites de tiempo de pantalla por edad. ¿Qué pasa con el uso en casa, donde la escuela no llega? ¿Y con las familias sin conectividad o sin herramientas para acompañar? Por eso la escuela necesita trabajar con las familias y no solo informar. Algo parecido propone el Acuerdo 982 de 2025 de Bogotá, que busca sensibilizar a cuidadores sobre el uso de pantallas de 0 a 6 años y priorizar el arte, el juego y la exploración del medio (Concejo de Bogotá, D. C., 2025)."
+    }
+   ],
+   "titulo": "Colombia crea una política pública para proteger a la niñez en el mundo digital"
   },
   {
    "n": 4,
-   "titulo": "Mi familia extraordinaria",
-   "icono": "img/estacion-04.png",
-   "tema": "Identidad cultural y emociones familiares",
-   "proposito": "Favorecer la construcción conjunta de la identidad cultural entre padres e hijos mediante una actividad creativa y colaborativa, para fortalecer los vínculos afectivos y promover la inclusión desde la diversidad familiar.",
-   "aventura": "Retomando el cuento de la primera estación, padres e hijos buscan qué familia de la historia se parece a la suya y qué cosas importantes llevan en su propio viaje. Después, cada familia crea una página con dibujos, fotos y palabras que la representan: al unirlas todas nace el 'Libro de las Familias Extraordinarias del Aula', que se exhibe en un mural.",
-   "etiquetas": [
-    "Arte",
-    "Vínculo",
-    "Libro colectivo"
+   "seccion": "Derechos de la infancia",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La Convención sobre los Derechos del Niño (1989), aprobada en Colombia por la Ley 12 de 1991, no habla de internet, pero sus artículos sirven para pensar el mundo digital. La Observación general núm. 25 (2021) explica cómo aplicarlos en el entorno digital (Comité de los Derechos del Niño, 2021), y la Ley 2489 de 2025 la incorpora como complemento de los derechos digitales en Colombia (Congreso de la República de Colombia, 2025, art. 4)."
+    },
+    {
+     "tipo": "lista",
+     "titulo": null,
+     "items": [
+      {
+       "rotulo": "Interés superior del niño (art. 3 de la Convención; art. 44 de la Constitución)",
+       "texto": "toda decisión sobre tecnología en la escuela debe pensar primero en el bienestar de niñas y niños."
+      },
+      {
+       "rotulo": "Vida privada (art. 16)",
+       "texto": "sus datos e imágenes se protegen, también en apps y plataformas. En Colombia, la Ley 1581 de 2012 y el Decreto 1377 de 2013 exigen reglas especiales y autorización del representante legal para tratar sus datos."
+      },
+      {
+       "rotulo": "Acceso a información adecuada (arts. 13 y 17)",
+       "texto": "tienen derecho a informarse y expresarse con contenidos apropiados para su edad."
+      },
+      {
+       "rotulo": "Protección contra toda forma de violencia (art. 19)",
+       "texto": "incluye riesgos en línea como el ciberacoso o la explotación, que la Ley 2489 de 2025 busca prevenir."
+      },
+      {
+       "rotulo": "Educación (art. 29) y juego (art. 31)",
+       "texto": "la tecnología no debe reemplazar el juego libre, el movimiento ni la relación cara a cara."
+      }
+     ]
+    },
+    {
+     "tipo": "bloque",
+     "rotulo": "Idea central",
+     "texto": "proteger no es aislar. Niñas y niños tienen derecho a estar protegidos y también a participar y aprender en el entorno digital, según su edad y con acompañamiento."
+    }
    ],
-   "materiales": [
-    "El cuento de la primera estación",
-    "Hojas de papel",
-    "Fotografías y dibujos familiares",
-    "Colores, tijeras y pegamento",
-    "Papel Kraft para el mural del libro colectivo"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
+   "titulo": "¿Qué derechos están en juego?"
   },
   {
    "n": 5,
-   "titulo": "Una escuela para todos",
-   "icono": "img/estacion-05.png",
-   "tema": "Participación y corresponsabilidad entre familia, escuela y comunidad",
-   "proposito": "Promover la participación y el trabajo colaborativo entre la familia, la escuela y la comunidad para reconocer la diversidad y construir estrategias que favorezcan la inclusión.",
-   "aventura": "Tras un juego con globos que rompe el hielo, las imágenes de niños y niñas muy diferentes abren la pregunta: ¿qué necesitamos para que todos participen? En grupos, los participantes resuelven un reto real: un niño llega de otro país y necesita apoyos distintos. Cada grupo propone soluciones y las pega en un mural de tres columnas: familia, escuela y comunidad.",
-   "etiquetas": [
-    "Juego",
-    "Reto en equipo",
-    "Mural"
+   "seccion": "Propuestas pedagógicas y reflexión del grupo",
+   "bloques": [
+    {
+     "tipo": "propuesta",
+     "n": 1,
+     "titulo": "Rincón de juego sin pantalla",
+     "texto": "Organizar el aula con bloques, arena, plastilina, disfraces y cuentos. Objetivo: que el juego manipulativo y simbólico sea la actividad principal. Cómo: rotar rincones cada semana y observar qué eligen los niños."
+    },
+    {
+     "tipo": "propuesta",
+     "n": 2,
+     "titulo": "Pantalla compartida y con propósito",
+     "texto": "Si se usa un dispositivo, que sea grupal, breve y guiado por la docente: ver juntos un cuento animado o una canción y luego dibujarlo o dramatizarlo. La ley colombiana no fija horas por edad, así que el tiempo se acuerda con la institución y las familias, priorizando el arte, el juego y la exploración del medio (Concejo de Bogotá, D. C., 2025). Objetivo: que la pantalla sea punto de partida para una actividad real."
+    },
+    {
+     "tipo": "propuesta",
+     "n": 3,
+     "titulo": "Escuela de familias sobre pantallas",
+     "texto": "Un taller, como lo pide la Ley 2489 de 2025 para las instituciones educativas, con acuerdos simples para casa: horarios sin pantalla (comidas, antes de dormir), que el adulto mire con el niño y conversen después, y alternativas de juego. Objetivo: que escuela y casa den el mismo mensaje."
+    },
+    {
+     "tipo": "propuesta",
+     "n": 4,
+     "titulo": "Primeros pasos de ciudadanía digital",
+     "texto": "Con lenguaje sencillo: \"no todo lo que veo es real\", \"mis datos y mi cara se cuidan\", \"si algo me incomoda se lo cuento a un adulto\". Y con las familias: pedir autorización antes de publicar fotos de los niños en redes o grupos de WhatsApp de la institución. Objetivo: sembrar hábitos de cuidado desde pequeños."
+    },
+    {
+     "tipo": "bloque",
+     "rotulo": "Reflexión del grupo",
+     "texto": "Como futuras docentes de primera infancia en Colombia, entendemos que el reto no es elegir entre pantallas y no pantallas, sino garantizar que cada niño tenga juego, vínculo y movimiento, y que la tecnología, cuando aparezca, tenga un propósito claro, un adulto al lado y datos protegidos. Aprendimos que la infancia cambia con la historia y que a la escuela le toca proteger y también educar, junto con las familias."
+    }
    ],
-   "materiales": [
-    "Globos",
-    "Imágenes de niños y niñas diversos",
-    "Tarjetas con el reto",
-    "Papel Kraft para el mural de tres columnas",
-    "Marcadores y cinta adhesiva"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
+   "titulo": "Cómo acompañamos desde la educación infantil"
   },
   {
    "n": 6,
-   "titulo": "El museo de la diversidad",
-   "icono": "img/estacion-06.png",
-   "tema": "Todos tenemos una historia que contar",
-   "proposito": "Reconocer y valorar las diferencias culturales, familiares, sociales y personales que enriquecen la comunidad educativa, mediante la participación conjunta de la familia, la escuela y la comunidad.",
-   "aventura": "Un video y la dinámica de 'el monstruo' muestran que cada persona interpreta el mundo a su manera, y que eso es un tesoro. Después, el aula se convierte en museo: cada familia exhibe un dibujo, una fotografía o un objeto que cuenta su historia, y todos recorren la exposición descubriendo semejanzas y diferencias.",
-   "etiquetas": [
-    "Video",
-    "Dinámica",
-    "Exposición"
-   ],
-   "materiales": [
-    "Video y equipo para proyectarlo",
-    "Hojas y lápices para la dinámica de 'el monstruo'",
-    "Un objeto, dibujo o fotografía por familia",
-    "Etiquetas para la exposición",
-    "Cinta adhesiva"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
-  },
-  {
-   "n": 7,
-   "titulo": "Historias que viajan",
-   "icono": "img/estacion-07.png",
-   "tema": "Mi familia en una maleta",
-   "proposito": "Reconocer y valorar las diferencias culturales, familiares, sociales y personales que enriquecen la comunidad educativa, mediante la participación conjunta de la familia, la escuela y la comunidad.",
-   "aventura": "Una maleta simbólica guarda las historias de las familias: costumbres, palabras, comidas, celebraciones y lugares del corazón. Cada familia decora la silueta de su propia maleta con dibujos, recortes y fotografías que cuentan quiénes son. La jornada termina con una exposición de maletas y un recorrido para celebrar lo que nos hace diferentes y lo que nos une.",
-   "etiquetas": [
-    "Memoria familiar",
-    "Creatividad",
-    "Exposición"
-   ],
-   "materiales": [
-    "Siluetas de maleta en cartulina",
-    "Recortes, revistas y fotografías",
-    "Colores y marcadores",
-    "Tijeras y pegamento",
-    "Espacio para la exposición de maletas"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
-  },
-  {
-   "n": 8,
-   "titulo": "La voz de mi comunidad",
-   "icono": "img/estacion-08.png",
-   "tema": "Mapa de la diversidad",
-   "proposito": "Reconocer y valorar las diferencias culturales, familiares, sociales y personales que enriquecen la comunidad educativa, mediante la participación conjunta de la familia, la escuela y la comunidad.",
-   "aventura": "Sobre un gran mapa de Colombia y España, cada familia marca el punto del que vienen sus raíces y pega junto a él un símbolo: una comida típica, una palabra de su tierra, una tradición, un color. El mapa se llena de historias y revela que nuestra comunidad está tejida de muchas raíces, y que todas hablan con voz propia.",
-   "etiquetas": [
-    "Mapa",
-    "Raíces",
-    "Símbolos"
-   ],
-   "materiales": [
-    "Mapa grande de Colombia y España",
-    "Señaladores o stickers",
-    "Tarjetas con símbolos: comidas, palabras, tradiciones",
-    "Colores",
-    "Pegamento o cinta adhesiva"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
-  },
-  {
-   "n": 9,
-   "titulo": "El árbol de las emociones",
-   "icono": "img/estacion-09.png",
-   "tema": "Reconocer, nombrar y expresar lo que sentimos",
-   "proposito": "Promover en los niños, las niñas y sus familias el reconocimiento y la expresión de sus emociones mediante la construcción colectiva del árbol de las emociones.",
-   "aventura": "Con un cuento y tarjetas de emociones (alegría, miedo, enojo, asombro, tristeza y calma), todos conversan sobre cómo se sienten hoy. Después, cada hoja de foami se convierte en una emoción dibujada y se pega en las ramas de un gran árbol colectivo. Para cerrar, cada familia elige un compromiso para acompañar las emociones de sus hijos: escuchar, dialogar, respirar, pedir ayuda y brindar afecto.",
-   "etiquetas": [
-    "Cuento",
-    "Emociones",
-    "Árbol colectivo"
-   ],
-   "materiales": [
-    "Cuento",
-    "Tarjetas de emociones",
-    "Hojas de foami",
-    "Árbol grande en cartulina o papel Kraft",
-    "Colores, marcadores y pegamento"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   }
-  },
-  {
-   "n": 10,
-   "titulo": "El espejo de la diversidad",
-   "icono": "img/estacion-10.png",
-   "tema": "Todos somos diferentes, todos somos importantes",
-   "proposito": "Promover en los niños, las niñas, las familias y la comunidad el reconocimiento y la valoración de la diversidad, mediante experiencias lúdicas, artísticas y participativas que permitan identificar sus características, capacidades, gustos y diferencias, fomentando el respeto, la autoestima, la empatía y la inclusión en los entornos familiar, escolar y comunitario.",
-   "aventura": "Con música infantil y la dinámica 'Descubriendo quién soy', cada participante se mira en el espejo y descubre quién aparece en él: qué cosas lo hacen único y qué le gusta hacer. Después de ver el video 'Los zapatos de Luis', todos comparten en qué se parecen y en qué son diferentes, y decoran a su gusto las imágenes de niños y niñas con diferentes características usando tijeras, lana y pegante. Para cerrar, cada quien presenta su trabajo y descubre que el espejo nos enseña que cada persona es única y valiosa, y que las diferencias no nos separan: nos ayudan a aprender unos de otros, en la familia, la escuela y la comunidad.",
-   "etiquetas": [
-    "Espejo",
-    "Diversidad",
-    "Todos somos importantes"
-   ],
-   "materiales": [
-    "Computador y televisor",
-    "Video e imágenes de inclusión educativa",
-    "Música infantil sobre inclusión",
-    "Tijeras, lana y pegante",
-    "Espejos"
-   ],
-   "foto": {
-    "titulo": "Espacio para tu foto",
-    "texto": "Pega aquí una foto de la actividad"
-   },
-   "fotos": {
-    "titulo": "Así vivimos el espejo de la diversidad",
-    "principal": {
-     "src": "img/fotos/est10-principal.jpg",
-     "w": 430,
-     "h": 582
+   "seccion": "Referencias (APA 7)",
+   "bloques": [
+    {
+     "tipo": "referencia",
+     "texto": "Ariès, P. (1987). El niño y la vida familiar en el Antiguo Régimen. Taurus."
     },
-    "galeria": [
-     {
-      "src": "img/fotos/est10-01.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est10-02.jpg",
-      "w": 452,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est10-03.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est10-04.jpg",
-      "w": 451,
-      "h": 445
-     },
-     {
-      "src": "img/fotos/est10-05.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est10-06.jpg",
-      "w": 452,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est10-07.jpg",
-      "w": 451,
-      "h": 451
-     },
-     {
-      "src": "img/fotos/est10-08.jpg",
-      "w": 452,
-      "h": 451
-     }
-    ]
-   }
-  }
- ],
- "iconos": {
-  "materiales": "img/materiales.png",
-  "foto": "img/foto.png"
- },
- "llegada": {
-  "titulo": "Llegada al destino",
-  "subtitulo": "…o mejor, al comienzo",
-  "parrafos": [
-   "Este viaje no termina en la décima estación. Termina cada mañana, cuando un niño entra al aula y encuentra que su nombre, su lengua, su historia y su manera de aprender tienen un lugar reservado.",
-   "La inclusión no es un punto del mapa al que se llega una sola vez: es la brújula con la que se camina todos los días. Mientras haya familias que cuenten sus historias, docentes que escuchen y una comunidad que abra la puerta, ningún niño viajará solo.",
-   "Que esta bitácora sea una invitación a seguir recorriendo: porque en un aula inclusiva cada niño y cada niña es visto, escuchado y valorado, exactamente como es."
-  ],
-  "cita": "Las diferencias no son escalas en el viaje: son el motivo del viaje."
- },
- "creditos": {
-  "titulo": "Créditos",
-  "datos": [
-   [
-    "Elaborado por",
-    "Tatiana Hernandez González & Yenny Cecilia Ramos Trochez"
-   ],
-   [
-    "",
-    "Licenciatura en Educación Infantil · Práctica Pedagógica V"
-   ],
-   [
-    "Proyecto",
-    "Una mirada a la inclusión educativa desde las aulas colombianas y españolas"
-   ],
-   [
-    "",
-    "Universidad INCCA de Colombia · 2026"
+    {
+     "tipo": "referencia",
+     "texto": "Asamblea General de las Naciones Unidas. (1989). Convención sobre los Derechos del Niño. https://www.unicef.org/es/convencion-derechos-nino/texto-convencion"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Comité de los Derechos del Niño. (2021). Observación general núm. 25 (2021) relativa a los derechos de los niños en relación con el entorno digital (CRC/C/GC/25). Naciones Unidas. https://www.ohchr.org/es/documents/general-comments-and-recommendations/general-comment-no-25-2021-childrens-rights-relation"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Concejo de Bogotá, D. C. (2025, 27 de mayo). Acuerdo 982 de 2025: Por medio del cual se trazan lineamientos para sensibilizar sobre el adecuado uso de pantallas en la primera infancia. https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?dt=S&i=179443"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Congreso de la República de Colombia. (1991, 22 de enero). Ley 12 de 1991: Por medio de la cual se aprueba la Convención sobre los Derechos del Niño. Diario Oficial No. 39.640. https://www.cancilleria.gov.co/normograma/compilacion/docs/ley_0012_1991.htm"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Congreso de la República de Colombia. (2012, 17 de octubre). Ley 1581 de 2012: Por la cual se dictan disposiciones generales para la protección de datos personales. https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Congreso de la República de Colombia. (2025, 17 de julio). Ley 2489 de 2025: Por medio de la cual se establecen disposiciones para el desarrollo de entornos digitales sanos y seguros para los niños, niñas y adolescentes del país. Diario Oficial No. 53.185. http://www.secretariasenado.gov.co/senado/basedoc/ley_2489_2025.html"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Constitución Política de Colombia. (1991). Artículo 44. https://dapre.presidencia.gov.co/normativa/normativa/Constitucion-Politica-Colombia-1991.pdf"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Presidencia de la República de Colombia. (2013, 27 de junio). Decreto 1377 de 2013: Por el cual se reglamenta parcialmente la Ley 1581 de 2012. https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=53646"
+    },
+    {
+     "tipo": "referencia",
+     "texto": "Radio Televisión Nacional de Colombia. (2012, 13 de junio). 58 años de la inauguración de la TV en Colombia. https://www.rtvc.gov.co/noticia/58-anos-de-la-inauguracion-de-la-tv-en-colombia"
+    }
    ]
-  ]
- }
+  }
+ ]
 }

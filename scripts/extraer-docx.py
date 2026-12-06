@@ -1,9 +1,19 @@
 #!/usr/bin/env python3
-"""Convierte la cartilla en Word (.docx) en src/cartilla.json y public/img/.
+"""Convierte la cartilla en Word (.docx) en src/cartilla.json.
 
-El texto se copia tal cual del documento; solo se reparte en las partes de la
-bitácora (portada, «Antes de zarpar», la ruta, las 10 estaciones, la llegada y
-los créditos) para que la web pueda maquetarlas.
+El texto se copia tal cual del documento. Se dejan fuera:
+  - lo que va antes de «Página 1. Portada» (instrucciones del borrador);
+  - los párrafos en cursiva, que según el propio documento son notas de
+    diseño («Diseño sugerido…», «Nota…», «[VERIFICAR]…»). Las sugerencias de
+    diseño marcadas en rojo se aplican en la maqueta (src/main.js).
+
+Cada «Página N. …» del Word es una página de la cartilla. Dentro de cada una
+el texto se reparte en bloques:
+  - parrafo: texto corrido;
+  - lista: viñetas «Rótulo: texto», con el párrafo «…:» que las presenta;
+  - bloque: párrafo «Rótulo: texto» (Reflexión crítica, Mirada crítica…);
+  - propuesta: «Propuesta N. Título. Texto»;
+  - referencia: una entrada de la bibliografía.
 
 Uso: python3 scripts/extraer-docx.py [ruta-al-docx]
 """
@@ -16,149 +26,115 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 DOCX = Path(sys.argv[1] if len(sys.argv) > 1 else
-            Path.home() / 'Downloads/Cartilla_Familias_Extraordinarias_ilustrada_10estaciones.docx')
-TOTAL_ESTACIONES = 10
+            Path.home() / 'Downloads/Cartilla_Infancias_y_tecnologias_digitales_Colombia.docx')
+
+# Pendientes del borrador que se resuelven aquí.
+ARREGLOS = {
+    # La referencia pedía el enlace oficial de UNICEF o ACNUDH.
+    '[VERIFICAR: añadir enlace oficial de UNICEF o ACNUDH].':
+        'https://www.unicef.org/es/convencion-derechos-nino/texto-convencion',
+    # La reflexión del grupo trae una base y dos indicaciones para las autoras:
+    # se publica la base, sin las indicaciones.
+    '[Escribir con voz propia, 5 a 8 líneas]. Sugerencia de base: c': 'C',
+    ' [Añadir una experiencia personal o de práctica].': '',
+}
 
 
 def leer(z):
-    """Párrafos del documento (también los de las tablas), en orden.
-
-    Cada párrafo es (texto, imágenes); en las etiquetas en negrita
-    («Propósito:  texto») se separa la etiqueta del valor con «|».
-    """
+    """Párrafos del documento: (estilo, texto, en_cursiva)."""
     doc = z.read('word/document.xml').decode()
-    rels = dict(re.findall(r'Id="(rId\d+)"[^>]*Target="([^"]+)"',
-                           z.read('word/_rels/document.xml.rels').decode()))
     salida = []
     for p in re.findall(r'<w:p[ >].*?</w:p>', doc[doc.find('<w:body>'):], re.S):
+        estilo = re.search(r'<w:pStyle w:val="([^"]+)"', p)
         trozos = []
         for r in re.findall(r'<w:r[ >].*?</w:r>', p, re.S):
             t = html.unescape(''.join(re.findall(r'<w:t[^>]*>([^<]*)</w:t>', r)))
             if t:
-                trozos.append((t, '<w:b/>' in r))
-        # «Etiqueta:  » en negrita seguida del valor normal.
-        if len(trozos) >= 2 and trozos[0][1] and trozos[0][0].rstrip().endswith(':'):
-            texto = trozos[0][0].strip() + '|' + ''.join(t for t, _ in trozos[1:]).strip()
-        else:
-            texto = ''.join(t for t, _ in trozos).strip()
-        imgs = [rels[r] for r in re.findall(r'r:embed="(rId\d+)"', p)]
-        # Un párrafo con imagen y texto se separa en dos: primero la imagen.
-        if imgs:
-            salida.append(('', imgs))
+                trozos.append((t, bool(re.search(r'<w:i/>|<w:i w:val="(1|true)"', r))))
+        texto = re.sub(r'\s+', ' ', ''.join(t for t, _ in trozos)).strip()
         if texto:
-            salida.append((texto, []))
+            salida.append((estilo.group(1) if estilo else '', texto,
+                           all(i for t, i in trozos if t.strip())))
     return salida
 
 
-class Lector:
-    def __init__(self, parrafos):
-        self.p, self.i = parrafos, 0
-
-    def texto(self):
-        """Siguiente párrafo con texto (las imágenes sueltas se guardan aparte)."""
-        while not self.p[self.i][0]:
-            self.i += 1
-        self.i += 1
-        return self.p[self.i - 1][0]
-
-    def imagen(self):
-        while not self.p[self.i][1]:
-            self.i += 1
-        self.i += 1
-        return self.p[self.i - 1][1][0]
-
-    def esperar(self, texto):
-        t = self.texto()
-        if t != texto:
-            sys.exit(f'Se esperaba «{texto}» y apareció «{t}»')
-
-    def campo(self, etiqueta):
-        k, _, v = self.texto().partition('|')
-        if k != etiqueta:
-            sys.exit(f'Se esperaba el campo «{etiqueta}» y apareció «{k}»')
-        return v
-
-    def hasta(self, fin):
-        """Párrafos hasta (sin incluir) el que empieza por «fin». Las
-        imágenes que haya por el camino quedan en self.vistas."""
-        salida, self.vistas = [], []
-        while not self.p[self.i][0].startswith(fin):
-            if self.p[self.i][0]:
-                salida.append(self.p[self.i][0])
-            self.vistas += self.p[self.i][1]
-            self.i += 1
-        return salida
+def rotulo(texto):
+    """«Rótulo: texto» → (rótulo, texto). El rótulo es corto y sin punto
+    (salvo entre paréntesis: «Objeto (art. 1)»)."""
+    m = re.match(r'^((?:[^:.(]|\([^)]*\)){2,90}?): (.+)$', texto)
+    return (m.group(1), m.group(2)) if m else (None, texto)
 
 
 def extraer(parrafos):
-    L = Lector(parrafos)
-    portada = {'sobretitulo': L.texto(), 'img': L.imagen(), 'titulo': L.texto(),
-               'subtitulo': L.texto(), 'lema': [L.texto().strip("'"), L.texto().strip("'")],
-               'proyecto': L.texto(), 'enfasis': L.texto(), 'autoras': L.texto(),
-               'programa': L.texto(), 'institucion': L.texto()}
+    inicio = next(i for i, (e, t, _) in enumerate(parrafos) if t.startswith('Página 1.'))
+    paginas = []
+    for estilo, texto, cursiva in parrafos[inicio:]:
+        m = re.match(r'^Página (\d+)\. (.+)$', texto)
+        if m and estilo.startswith('Ttulo'):
+            paginas.append({'n': int(m.group(1)), 'seccion': m.group(2), 'bloques': []})
+            continue
+        if cursiva:
+            continue
+        for viejo, nuevo in ARREGLOS.items():
+            texto = texto.replace(viejo, nuevo)
+        pag, bloques = paginas[-1], paginas[-1]['bloques']
 
-    zarpar = {'titulo': L.texto().lstrip('✈ '), 'subtitulo': L.texto()}
-    zarpar['ficha'] = {'titulo': f'{L.texto()} {L.texto()}'.capitalize(), 'anio': L.texto(),
-                       'datos': [L.texto().rstrip().split('|') for _ in range(5)]}
-    zarpar['ficha']['datos'] = [[k.rstrip(':'), v] for k, v in zarpar['ficha']['datos']]
-    titulo_mision = L.texto().rstrip(':').strip()
-    zarpar['mision'] = {'titulo': titulo_mision, 'parrafos': L.hasta('¿Cómo recorrer')}
-    zarpar['recorrer'] = {'titulo': L.texto(), 'texto': L.texto()}
+        if texto.startswith('Título: '):
+            pag['titulo'] = texto.removeprefix('Título: ')
+        elif estilo.startswith('Lista'):
+            k, v = rotulo(texto)
+            if not (bloques and bloques[-1]['tipo'] == 'lista' and not bloques[-1].get('cerrada')):
+                # El párrafo «…:» de justo antes presenta la lista.
+                titulo = bloques.pop()['texto'] if bloques and bloques[-1].get('presenta') else None
+                bloques.append({'tipo': 'lista', 'titulo': titulo, 'items': []})
+            bloques[-1]['items'].append({'rotulo': k, 'texto': v})
+        else:
+            if bloques and bloques[-1]['tipo'] == 'lista':
+                bloques[-1]['cerrada'] = True
+            m = re.match(r'^Propuesta (\d+)\. ([^.]+)\. (.+)$', texto)
+            if m:
+                bloques.append({'tipo': 'propuesta', 'n': int(m.group(1)),
+                                'titulo': m.group(2), 'texto': m.group(3)})
+            elif pag['n'] == len(paginas) and pag['seccion'].startswith('Referencias'):
+                bloques.append({'tipo': 'referencia', 'texto': texto})
+            elif texto.endswith(':'):
+                bloques.append({'tipo': 'parrafo', 'texto': texto, 'presenta': True})
+            else:
+                k, v = rotulo(texto)
+                bloques.append({'tipo': 'bloque', 'rotulo': k, 'texto': v} if k
+                               else {'tipo': 'parrafo', 'texto': texto})
 
-    ruta = {'titulo': L.texto(), 'subtitulo': L.texto(), 'img': L.imagen(), 'texto': L.texto()}
+    for pag in paginas:
+        for b in pag['bloques']:
+            b.pop('cerrada', None)
+            b.pop('presenta', None)
 
-    estaciones, icono_materiales, icono_foto = [], None, None
-    for n in range(1, TOTAL_ESTACIONES + 1):
-        L.esperar(str(n))
-        L.esperar(f'ESTACIÓN {n}')
-        e = {'n': n, 'titulo': L.texto(), 'icono': L.imagen(), 'tema': L.texto(),
-             'proposito': L.campo('Propósito:'), 'aventura': L.campo('La aventura:'),
-             'etiquetas': [t.strip() for t in L.texto().split('·')]}
-        icono_materiales = L.imagen()
-        L.esperar('MATERIALES')
-        e['materiales'] = [m.lstrip('• ') for m in L.hasta('ESPACIO PARA TU FOTO')]
-        icono_foto = L.vistas[0]
-        e['foto'] = {'titulo': L.texto().capitalize(), 'texto': L.texto()}
-        estaciones.append(e)
-
-    llegada = {'titulo': L.texto(), 'subtitulo': L.texto()}
-    cuerpo = L.hasta('CRÉDITOS')
-    llegada['parrafos'], llegada['cita'] = cuerpo[:-1], cuerpo[-1].strip("'")
-    L.esperar('CRÉDITOS')
-    creditos = {'titulo': 'Créditos', 'datos': []}
-    while L.i < len(L.p):
-        t = L.texto()
-        k, _, v = t.replace(': ', '|', 1).partition('|') if re.match(r'^[^:]{1,20}: ', t) else ('', '', t)
-        creditos['datos'].append([k.rstrip(':'), v.strip()])
-
-    return {'portada': portada, 'zarpar': zarpar, 'ruta': ruta, 'estaciones': estaciones,
-            'iconos': {'materiales': icono_materiales, 'foto': icono_foto},
-            'llegada': llegada, 'creditos': creditos}
+    # La portada es texto suelto: título, pregunta, programa e integrantes.
+    portada = [b['texto'] if b['tipo'] == 'parrafo' else f"{b['rotulo']}: {b['texto']}"
+               for b in paginas.pop(0)['bloques']]
+    titulo, subtitulo, programa, personas = portada
+    integrantes, _, docente = personas.removeprefix('Integrantes: ').partition('. Docente: ')
+    docente = docente.rstrip('.')
+    return {
+        'portada': {
+            'titulo': titulo, 'subtitulo': subtitulo,
+            'programa': [s.strip() + '.' for s in programa.rstrip('.').split('. ')],
+            'integrantes': [s.strip() for s in integrantes.split(',')],
+            # «[nombre de la profe]» queda vacío hasta que el Word lo tenga.
+            'docente': None if docente.startswith('[') else docente,
+        },
+        'paginas': paginas,
+    }
 
 
 def main():
-    z = zipfile.ZipFile(DOCX)
-    datos = extraer(leer(z))
-
-    destino = RAIZ / 'public/img'
-    destino.mkdir(parents=True, exist_ok=True)
-    for viejo in destino.glob('*'):
-        viejo.unlink()
-
-    def copiar(src, nombre):
-        ext = Path(src).suffix
-        (destino / (nombre + ext)).write_bytes(z.read('word/' + src))
-        return f'img/{nombre}{ext}'
-
-    datos['portada']['img'] = copiar(datos['portada']['img'], 'portada')
-    datos['ruta']['img'] = copiar(datos['ruta']['img'], 'ruta')
-    for e in datos['estaciones']:
-        e['icono'] = copiar(e['icono'], f'estacion-{e["n"]:02d}')
-    for k, src in datos['iconos'].items():
-        datos['iconos'][k] = copiar(src, k)
-
+    datos = extraer(leer(zipfile.ZipFile(DOCX)))
+    # Indicaciones del borrador que hayan quedado en el texto («[VERIFICAR…]»).
+    pendientes = re.findall(r'\[[^\]"]*\s[^\]"]*\]', json.dumps(datos, ensure_ascii=False))
     (RAIZ / 'src/cartilla.json').write_text(json.dumps(datos, ensure_ascii=False, indent=1) + '\n')
-    print(f'{len(datos["estaciones"])} estaciones → src/cartilla.json')
+    print(f'{len(datos["paginas"]) + 1} páginas → src/cartilla.json')
+    if pendientes:
+        print('Quedan textos entre corchetes:', *pendientes, sep='\n  ')
 
 
 if __name__ == '__main__':

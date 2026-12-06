@@ -3,28 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="Familias Extraordinarias: bitácora de un viaje hacia la inclusión. Cartilla pedagógica." />
-  <title>Familias Extraordinarias</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧳</text></svg>" />
+  <meta name="description" content="Infancias, transformaciones y desafíos del futuro: cartilla digital sobre infancia y tecnologías digitales en Colombia." />
+  <meta name="theme-color" content="#ffb547" />
+  <title>Infancias, transformaciones y desafíos del futuro</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400,0..100&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/src/style.css" />
 </head>
 <body>
-  <main class="mesa">
-    <div class="caja-libro">
-    <div id="libro" class="libro" aria-label="Familias Extraordinarias: usa las flechas o desliza para pasar la página"></div>
-    </div>
-  </main>
+  <header class="barra">
+    <button class="marca" data-ir="0">Infancias <span>y tecnologías digitales</span></button>
+    <nav id="pasos" class="pasos" aria-label="Páginas de la cartilla"></nav>
+  </header>
 
-  <nav class="controles" aria-label="Navegación de la cartilla">
-    <button id="anterior" aria-label="Página anterior">‹</button>
-    <button id="indice" class="indice-btn">La ruta</button>
+  <main id="pista" class="pista" aria-roledescription="cartilla" aria-label="Infancias, transformaciones y desafíos del futuro"></main>
+
+  <nav class="flechas" aria-label="Pasar de página">
+    <button id="anterior" aria-label="Página anterior">←</button>
     <span id="contador" class="contador" aria-live="polite"></span>
-    <button id="siguiente" aria-label="Página siguiente">›</button>
+    <button id="siguiente" aria-label="Página siguiente">→</button>
   </nav>
-  <p class="ayuda">Desliza o toca el borde de la hoja para pasar la página</p>
 
   <script type="module" src="/src/main.js"></script>
 </body>
