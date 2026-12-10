@@ -28,6 +28,23 @@ una tarjeta con icono y frase corta por derecho, y referencias en lista con
 sangría francesa y orden alfabético. Los iconos son de
 [Lucide](https://lucide.dev) (`lucide-static`).
 
+## Juego: ¿Cuándo sale el carrito?
+
+https://tatishernandez.github.io/cartilla/juego/ (`juego/index.html`, `src/juego/`)
+
+Un carrito avanza a velocidad constante y se esconde detrás de un túnel o de
+unos arbustos; hay que presionar ¡YA! (o la barra espaciadora, o tocar la
+escena) justo cuando va a salir. Practica la anticipación de velocidad, la
+misma habilidad de la prueba psicotécnica para conducir.
+
+- 5 rondas, cada una a una velocidad distinta (el carrito pasa escondido entre
+  1 y 2,6 segundos, en desorden).
+- Al presionar, el carrito se congela y el obstáculo se vuelve transparente para
+  ver cuánto le faltaba o cuánto se pasó. Estrellas según el error: 3 (≤ 0,10 s),
+  2 (≤ 0,25 s), 1 (≤ 0,5 s). Una barra muestra si fue pronto o tarde.
+- Las presiones antes de que el carrito se esconda del todo no cuentan.
+- El récord y el sonido se guardan en el navegador.
+
 ## Desarrollo
 
 ```bash

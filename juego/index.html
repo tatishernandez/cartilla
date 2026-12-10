@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="¿Cuándo sale el carrito? Un juego para niñas y niños: adivina cuándo sale el carrito del túnel." />
+  <meta name="theme-color" content="#8fd3ff" />
+  <title>¿Cuándo sale el carrito?</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/juego/juego.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="cabecera">
+      <h1>¿Cuándo sale el <span>carrito</span>?</h1>
+      <ol id="rondas" class="rondas" aria-label="Estrellas de cada ronda"></ol>
+      <button id="sonido" class="redondo" aria-pressed="true" aria-label="Sonido">🔊</button>
+    </header>
+
+    <div id="escena" class="escena" aria-hidden="true">
+      <div class="sol"></div>
+      <div class="nube n1"></div>
+      <div class="nube n2"></div>
+      <div class="nube n3"></div>
+      <svg class="colinas" viewBox="0 0 400 100" preserveAspectRatio="none">
+        <path d="M0 70 C60 30 110 40 160 60 C210 80 250 35 300 40 C350 45 380 60 400 55 L400 100 L0 100 Z" fill="#9ee09e" />
+        <path d="M0 85 C50 65 120 70 180 80 C240 90 300 65 400 75 L400 100 L0 100 Z" fill="#7ccf83" />
+      </svg>
+      <div class="carretera"></div>
+      <div id="carro" class="carro"></div>
+      <div id="obstaculo" class="obstaculo"></div>
+      <div id="meta" class="meta"><span>¡Aquí salía!</span></div>
+      <div id="flecha" class="flecha"><span></span></div>
+      <p id="aviso" class="aviso"></p>
+    </div>
+
+    <section class="tablero">
+      <button id="ya" class="ya">¡YA!<small>o la barra espaciadora</small></button>
+      <div id="resultado" class="resultado" aria-live="polite" hidden>
+        <p id="estrellas" class="estrellas"></p>
+        <div class="resultado-texto">
+          <h2 id="mensaje"></h2>
+          <p id="detalle" class="detalle"></p>
+        </div>
+        <div class="medidor" aria-hidden="true">
+          <div class="barra"><span id="marcador" class="marcador">🚗</span></div>
+          <div class="etiquetas"><span>⬅ Muy pronto</span><span>🎯</span><span>Muy tarde ➡</span></div>
+        </div>
+        <button id="siguiente" class="boton">Siguiente ▶</button>
+      </div>
+    </section>
+  </div>
+
+  <dialog id="inicio" class="modal">
+    <h2>¿Cuándo sale el carrito?</h2>
+    <ol class="pasos">
+      <li><b>1</b>Mira bien qué tan rápido va el carrito.</li>
+      <li><b>2</b>El carrito se esconde detrás de algo.</li>
+      <li><b>3</b>Toca <em>¡YA!</em> o la barra espaciadora justo cuando creas que va a salir.</li>
+    </ol>
+    <p class="pista">Cada vez el carrito va a una velocidad distinta. ¡Son 5 rondas!</p>
+    <button id="jugar" class="boton grande">¡A jugar!</button>
+    <details class="adultos">
+      <summary>Para adultos: ¿qué se practica?</summary>
+      <p>Anticipación de velocidad: calcular cuándo llegará un objeto en movimiento aunque deje de verse.
+        Es la misma habilidad que mide la prueba de anticipación de velocidad del reconocimiento
+        psicotécnico para conducir (DGT). La barra muestra si se presionó antes o después y por cuántos
+        segundos.</p>
+    </details>
+  </dialog>
+
+  <dialog id="final" class="modal">
+    <h2 id="final-titulo"></h2>
+    <p id="final-total" class="total"></p>
+    <ol id="final-lista" class="lista-rondas"></ol>
+    <p id="final-record" class="pista"></p>
+    <button id="otra" class="boton grande">Jugar otra vez</button>
+  </dialog>
+
+  <script type="module" src="/src/juego/juego.js"></script>
+</body>
+</html>
