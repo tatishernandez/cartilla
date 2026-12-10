@@ -69,10 +69,19 @@ p { margin: 0; }
   overflow: hidden;
   border: 4px solid var(--tinta);
   border-radius: 28px;
-  background: linear-gradient(#7ccbff, #c9ecff 70%);
+  background: var(--cielo-escena, linear-gradient(#7ccbff, #c9ecff 70%));
   box-shadow: 0 8px 0 var(--tinta);
   touch-action: manipulation;
+  transition: background 0.4s;
 }
+
+/* Cielo y carretera de cada escenario */
+.escena[data-escena='campo'] { --cielo-escena: linear-gradient(#7ccbff, #c9ecff 70%); }
+.escena[data-escena='ciudad'] { --cielo-escena: linear-gradient(#ff9a8b, #ffc3a0 45%, #ffe5b4 75%); }
+.escena[data-escena='nieve'] { --cielo-escena: linear-gradient(#a9d6ff, #e8f4ff 75%); --borde-carretera: #fff; }
+.escena[data-escena='playa'] { --cielo-escena: linear-gradient(#4fc3f7, #b3ecff 70%); --asfalto: #7d7f94; }
+
+.fondo { position: absolute; inset: 0; }
 .sol {
   position: absolute;
   right: 7%;
@@ -82,6 +91,13 @@ p { margin: 0; }
   border-radius: 50%;
   background: var(--sol);
   box-shadow: 0 0 0 12px #ffd23f55, 0 0 0 26px #ffd23f22;
+}
+.sol.atardecer {
+  top: 30%;
+  right: 12%;
+  width: 16%;
+  background: #ff7b54;
+  box-shadow: 0 0 0 14px #ff7b5444, 0 0 0 30px #ff7b5422;
 }
 .nube {
   position: absolute;
@@ -103,16 +119,32 @@ p { margin: 0; }
 .n2 { top: 24%; left: 46%; width: 10%; animation-duration: 55s; animation-delay: -20s; }
 .n3 { top: 8%; left: 70%; width: 8%; animation-duration: 48s; animation-delay: -35s; }
 @keyframes nube { from { translate: -40vw 0; } to { translate: 40vw 0; } }
+.escena[data-escena='ciudad'] .nube { background: #ffe1d6; opacity: 0.8; }
+.escena[data-escena='ciudad'] .nube::before, .escena[data-escena='ciudad'] .nube::after { background: #ffe1d6; }
 
-.colinas { position: absolute; left: 0; right: 0; bottom: 18%; width: 100%; height: 34%; }
+/* Copos de nieve que caen */
+.nieve {
+  position: absolute;
+  inset: -20% 0 0;
+  background-image:
+    radial-gradient(#fff 2px, transparent 2.5px),
+    radial-gradient(#fff 1.5px, transparent 2px);
+  background-size: 60px 60px, 38px 38px;
+  background-position: 0 0, 19px 25px;
+  animation: nieva 6s linear infinite;
+  opacity: 0.9;
+}
+@keyframes nieva { to { background-position: 30px 120px, 0 114px; } }
+
+.lejos { position: absolute; left: 0; right: 0; bottom: 18%; width: 100%; height: 40%; }
 .carretera {
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
   height: 20%;
-  background: #555b78;
-  border-top: 4px solid var(--tinta);
+  background: var(--asfalto, #555b78);
+  border-top: 4px solid var(--borde-carretera, var(--tinta));
 }
 .carretera::after {
   content: '';
@@ -128,7 +160,7 @@ p { margin: 0; }
   position: absolute;
   left: 0;
   bottom: 9%;
-  width: 13%; /* = LARGO en juego.js */
+  width: 13%; /* lo fija juego.js según el carrito */
   z-index: 2;
 }
 .carro svg { display: block; width: 100%; height: auto; }
@@ -142,29 +174,33 @@ p { margin: 0; }
 @keyframes giro { to { transform: rotate(360deg); } }
 @keyframes bache { to { transform: translateY(-1.5%); } }
 
+/* El obstáculo tapa desde su borde izquierdo hasta más allá de la escena. */
 .obstaculo {
   position: absolute;
-  bottom: 4%;
-  height: 62%;
+  bottom: 0;
+  width: 72%; /* = OBSTACULO en juego.js */
+  height: auto;
+  aspect-ratio: 700 / 310;
+  overflow: visible;
   z-index: 3;
   transition: opacity 0.35s;
 }
-.obstaculo svg { display: block; width: 100%; height: 100%; overflow: visible; }
 .obstaculo.rayos-x { opacity: 0.28; }
 /* Al revelar, el carrito pasa por delante del obstáculo transparente. */
 .escena.revelado .carro { z-index: 4; }
 
-/* Lo que aparece al presionar */
-
+/* La meta: una franja a cuadros que siempre se ve */
 .meta {
   position: absolute;
-  bottom: 3%;
-  height: 34%;
-  width: 0;
-  z-index: 4;
-  border-left: 4px dashed var(--tinta);
-  opacity: 0;
-  transition: opacity 0.3s;
+  bottom: 2%;
+  height: 24%;
+  width: clamp(10px, 1.6%, 18px);
+  translate: -50% 0;
+  z-index: 5;
+  border: 3px solid var(--tinta);
+  border-radius: 4px;
+  background: repeating-conic-gradient(var(--tinta) 0 25%, #fff 0 50%) 0 0 / 10px 10px;
+  box-shadow: 0 0 0 4px #ffd23faa;
 }
 .meta span {
   position: absolute;
@@ -176,14 +212,14 @@ p { margin: 0; }
   border: 3px solid var(--tinta);
   border-radius: 999px;
   background: var(--sol);
-  font-weight: 600;
+  font-weight: 700;
   font-size: clamp(11px, 1.5vw, 16px);
 }
-.meta.visible { opacity: 1; }
+.meta span::before { content: '🏁 '; }
 
 .flecha {
   position: absolute;
-  bottom: 30%;
+  bottom: 38%;
   height: 6px;
   z-index: 4;
   min-width: 4px;
@@ -207,7 +243,7 @@ p { margin: 0; }
 .flecha.pasado::before, .flecha.pasado::after { background: #f08a00; }
 .flecha span {
   position: absolute;
-  top: 12px;
+  bottom: 14px;
   left: 50%;
   translate: -50% 0;
   white-space: nowrap;
@@ -241,6 +277,7 @@ p { margin: 0; }
   pointer-events: none;
 }
 .aviso.visible { opacity: 1; scale: 1; }
+.aviso small { display: block; font-size: 0.6em; font-weight: 500; margin-top: 4px; }
 
 /* Tablero: botón ¡YA! o resultado */
 
@@ -384,7 +421,8 @@ p { margin: 0; }
 }
 @media (max-width: 560px) {
   .app { padding: 10px 10px 20px; gap: 12px; }
-  .escena { aspect-ratio: 4 / 3; border-radius: 20px; }
+  .escena { aspect-ratio: 16 / 11; border-radius: 20px; }
+  .lejos { height: 30%; }
   .rondas li { min-width: 38px; height: 30px; font-size: 13px; }
   .rondas li.hecha { font-size: 11px; }
   .estrellas { font-size: 34px; }
@@ -394,5 +432,5 @@ p { margin: 0; }
   .ya small { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .nube, .carro.andando svg { animation: none; }
+  .nube, .nieve, .carro.andando svg { animation: none; }
 }

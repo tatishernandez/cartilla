@@ -28,21 +28,25 @@ una tarjeta con icono y frase corta por derecho, y referencias en lista con
 sangría francesa y orden alfabético. Los iconos son de
 [Lucide](https://lucide.dev) (`lucide-static`).
 
-## Juego: ¿Cuándo sale el carrito?
+## Juego: ¿Cuándo llega el carrito?
 
 https://tatishernandez.github.io/cartilla/juego/ (`juego/index.html`, `src/juego/`)
 
-Un carrito avanza a velocidad constante y se esconde detrás de un túnel o de
-unos arbustos; hay que presionar ¡YA! (o la barra espaciadora, o tocar la
-escena) justo cuando va a salir. Practica la anticipación de velocidad, la
-misma habilidad de la prueba psicotécnica para conducir.
+Un carrito avanza a velocidad constante y se esconde detrás de un obstáculo que
+tapa el camino hasta el final, así que ya no se vuelve a ver. Hay que presionar
+¡YA! (o la barra espaciadora, o tocar la escena) justo cuando su nariz llega a
+la meta, una franja a cuadros que sí se ve. Practica la anticipación de
+velocidad, la misma habilidad de la prueba psicotécnica para conducir.
 
-- 5 rondas, cada una a una velocidad distinta (el carrito pasa escondido entre
-  1 y 2,6 segundos, en desorden).
+- 5 rondas, cada una a una velocidad distinta: la nariz tarda entre 1 y 2,6
+  segundos (en desorden) desde la entrada del obstáculo hasta la meta.
+- 4 escenarios (`escenarios.js`: campo, ciudad, bosque nevado, playa) y 4
+  carritos (`carros.js`: sedán, bus escolar, camioneta, deportivo), repartidos
+  sin repetirse seguidos.
+- Un solo intento por ronda: la primera presión cuenta, aunque sea muy pronto.
 - Al presionar, el carrito se congela y el obstáculo se vuelve transparente para
   ver cuánto le faltaba o cuánto se pasó. Estrellas según el error: 3 (≤ 0,10 s),
   2 (≤ 0,25 s), 1 (≤ 0,5 s). Una barra muestra si fue pronto o tarde.
-- Las presiones antes de que el carrito se esconda del todo no cuentan.
 - El récord y el sonido se guardan en el navegador.
 
 ## Desarrollo

@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="description" content="¿Cuándo sale el carrito? Un juego para niñas y niños: adivina cuándo sale el carrito del túnel." />
+  <meta name="description" content="¿Cuándo llega el carrito? Un juego para niñas y niños: adivina cuándo llega el carrito escondido a la meta." />
   <meta name="theme-color" content="#8fd3ff" />
-  <title>¿Cuándo sale el carrito?</title>
+  <title>¿Cuándo llega el carrito?</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚗</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,24 +15,17 @@
 <body>
   <div class="app">
     <header class="cabecera">
-      <h1>¿Cuándo sale el <span>carrito</span>?</h1>
+      <h1>¿Cuándo llega el <span>carrito</span>?</h1>
       <ol id="rondas" class="rondas" aria-label="Estrellas de cada ronda"></ol>
       <button id="sonido" class="redondo" aria-pressed="true" aria-label="Sonido">🔊</button>
     </header>
 
     <div id="escena" class="escena" aria-hidden="true">
-      <div class="sol"></div>
-      <div class="nube n1"></div>
-      <div class="nube n2"></div>
-      <div class="nube n3"></div>
-      <svg class="colinas" viewBox="0 0 400 100" preserveAspectRatio="none">
-        <path d="M0 70 C60 30 110 40 160 60 C210 80 250 35 300 40 C350 45 380 60 400 55 L400 100 L0 100 Z" fill="#9ee09e" />
-        <path d="M0 85 C50 65 120 70 180 80 C240 90 300 65 400 75 L400 100 L0 100 Z" fill="#7ccf83" />
-      </svg>
+      <div id="fondo" class="fondo"></div>
       <div class="carretera"></div>
       <div id="carro" class="carro"></div>
-      <div id="obstaculo" class="obstaculo"></div>
-      <div id="meta" class="meta"><span>¡Aquí salía!</span></div>
+      <svg id="obstaculo" class="obstaculo" viewBox="0 0 700 310" preserveAspectRatio="xMinYMax meet"></svg>
+      <div id="meta" class="meta"><span>Meta</span></div>
       <div id="flecha" class="flecha"><span></span></div>
       <p id="aviso" class="aviso"></p>
     </div>
@@ -55,20 +48,20 @@
   </div>
 
   <dialog id="inicio" class="modal">
-    <h2>¿Cuándo sale el carrito?</h2>
+    <h2>¿Cuándo llega el carrito?</h2>
     <ol class="pasos">
-      <li><b>1</b>Mira bien qué tan rápido va el carrito.</li>
-      <li><b>2</b>El carrito se esconde detrás de algo.</li>
-      <li><b>3</b>Toca <em>¡YA!</em> o la barra espaciadora justo cuando creas que va a salir.</li>
+      <li><b>1</b><span>Mira bien qué tan rápido va el carrito.</span></li>
+      <li><b>2</b><span>El carrito se esconde y ya no lo vuelves a ver.</span></li>
+      <li><b>3</b><span>Toca <em>¡YA!</em> o la barra espaciadora justo cuando creas que llega a la meta 🏁.</span></li>
     </ol>
-    <p class="pista">Cada vez el carrito va a una velocidad distinta. ¡Son 5 rondas!</p>
+    <p class="pista">Solo tienes un intento por ronda y cada vez el carrito va a una velocidad distinta. ¡Son 5 rondas!</p>
     <button id="jugar" class="boton grande">¡A jugar!</button>
     <details class="adultos">
       <summary>Para adultos: ¿qué se practica?</summary>
-      <p>Anticipación de velocidad: calcular cuándo llegará un objeto en movimiento aunque deje de verse.
-        Es la misma habilidad que mide la prueba de anticipación de velocidad del reconocimiento
-        psicotécnico para conducir (DGT). La barra muestra si se presionó antes o después y por cuántos
-        segundos.</p>
+      <p>Anticipación de velocidad: calcular cuándo llegará a un punto un objeto en movimiento que ya no
+        se ve. Es la misma habilidad que mide la prueba de anticipación de velocidad del reconocimiento
+        psicotécnico para conducir (DGT). La barra muestra si se presionó antes o después de que el carrito
+        llegara a la meta, y por cuántos segundos.</p>
     </details>
   </dialog>
 
